@@ -1,0 +1,193 @@
+== adult seed 0: tilt sweep; effective mass in high interval per config:
+   tilt_l1: 0.120 (uniform 0.208)
+   tilt_l2: 0.067 (uniform 0.208)
+   tilt_l4: 0.021 (uniform 0.208)
+   tilt_l8: 0.003 (uniform 0.208)
+   hard_high: 0.026 (uniform 0.208)
+  [tilt_l1] 15000 steps, 331s, loss 1.091
+  tilt_l1@6000: joint-attack 0.660 tpr1 0.031 | best single 0.595 @t=150 num 0.531 cat 0.623 | TSTR 0.877 WD 0.173 TV 0.114
+  tilt_l1@9000: joint-attack 0.677 tpr1 0.047 | best single 0.610 @t=100 num 0.531 cat 0.643 | TSTR 0.887 WD 0.098 TV 0.072
+  tilt_l1@12000: joint-attack 0.709 tpr1 0.096 | best single 0.632 @t=125 num 0.545 cat 0.672 | TSTR 0.884 WD 0.083 TV 0.096
+  tilt_l1@15000: joint-attack 0.743 tpr1 0.061 | best single 0.644 @t=100 num 0.565 cat 0.694 | TSTR 0.884 WD 0.084 TV 0.085
+  [tilt_l2] 15000 steps, 317s, loss 1.145
+  tilt_l2@6000: joint-attack 0.636 tpr1 0.025 | best single 0.580 @t=150 num 0.522 cat 0.611 | TSTR 0.876 WD 0.182 TV 0.090
+  tilt_l2@9000: joint-attack 0.652 tpr1 0.029 | best single 0.592 @t=150 num 0.524 cat 0.619 | TSTR 0.881 WD 0.095 TV 0.112
+  tilt_l2@12000: joint-attack 0.668 tpr1 0.062 | best single 0.610 @t=125 num 0.532 cat 0.646 | TSTR 0.879 WD 0.087 TV 0.117
+  tilt_l2@15000: joint-attack 0.701 tpr1 0.061 | best single 0.619 @t=125 num 0.543 cat 0.665 | TSTR 0.881 WD 0.098 TV 0.074
+  [tilt_l4] 15000 steps, 484s, loss 1.200
+  tilt_l4@6000: joint-attack 0.603 tpr1 0.017 | best single 0.577 @t=50 num 0.532 cat 0.581 | TSTR 0.862 WD 0.171 TV 0.231
+  tilt_l4@9000: joint-attack 0.601 tpr1 0.033 | best single 0.570 @t=125 num 0.515 cat 0.593 | TSTR 0.885 WD 0.134 TV 0.223
+  tilt_l4@12000: joint-attack 0.613 tpr1 0.034 | best single 0.580 @t=125 num 0.522 cat 0.605 | TSTR 0.883 WD 0.110 TV 0.202
+  tilt_l4@15000: joint-attack 0.637 tpr1 0.022 | best single 0.580 @t=150 num 0.525 cat 0.615 | TSTR 0.872 WD 0.112 TV 0.118
+  [tilt_l8] 15000 steps, 468s, loss 1.199
+  tilt_l8@6000: joint-attack 0.549 tpr1 0.024 | best single 0.555 @t=50 num 0.525 cat 0.546 | TSTR 0.874 WD 0.332 TV 0.149
+  tilt_l8@9000: joint-attack 0.530 tpr1 0.019 | best single 0.550 @t=10 num 0.517 cat 0.552 | TSTR 0.865 WD 0.211 TV 0.321
+  tilt_l8@12000: joint-attack 0.550 tpr1 0.017 | best single 0.561 @t=75 num 0.520 cat 0.561 | TSTR 0.887 WD 0.252 TV 0.202
+  tilt_l8@15000: joint-attack 0.559 tpr1 0.013 | best single 0.560 @t=8 num 0.519 cat 0.565 | TSTR 0.852 WD 0.121 TV 0.157
+  [hard_high] 15000 steps, 337s, loss 1.114
+  hard_high@6000: joint-attack 0.644 tpr1 0.024 | best single 0.576 @t=150 num 0.528 cat 0.604 | TSTR 0.873 WD 0.207 TV 0.111
+  hard_high@9000: joint-attack 0.655 tpr1 0.035 | best single 0.586 @t=125 num 0.518 cat 0.618 | TSTR 0.875 WD 0.102 TV 0.077
+  hard_high@12000: joint-attack 0.682 tpr1 0.081 | best single 0.605 @t=100 num 0.532 cat 0.644 | TSTR 0.884 WD 0.096 TV 0.097
+  hard_high@15000: joint-attack 0.704 tpr1 0.052 | best single 0.608 @t=125 num 0.535 cat 0.661 | TSTR 0.888 WD 0.114 TV 0.070
+saved results2/adult_s0.json
+== adult seed 1: tilt sweep; effective mass in high interval per config:
+   tilt_l1: 0.089 (uniform 0.170)
+   tilt_l2: 0.044 (uniform 0.170)
+   tilt_l4: 0.011 (uniform 0.170)
+   tilt_l8: 0.001 (uniform 0.170)
+   hard_high: 0.020 (uniform 0.170)
+  [tilt_l1] 15000 steps, 585s, loss 1.093
+  tilt_l1@6000: joint-attack 0.647 tpr1 0.049 | best single 0.591 @t=125 num 0.533 cat 0.618 | TSTR 0.869 WD 0.147 TV 0.131
+  tilt_l1@9000: joint-attack 0.682 tpr1 0.044 | best single 0.610 @t=75 num 0.539 cat 0.649 | TSTR 0.851 WD 0.099 TV 0.105
+  tilt_l1@12000: joint-attack 0.702 tpr1 0.079 | best single 0.617 @t=125 num 0.548 cat 0.674 | TSTR 0.875 WD 0.108 TV 0.129
+  tilt_l1@15000: joint-attack 0.726 tpr1 0.063 | best single 0.635 @t=100 num 0.555 cat 0.692 | TSTR 0.860 WD 0.128 TV 0.145
+  [tilt_l2] 15000 steps, 332s, loss 1.136
+  tilt_l2@6000: joint-attack 0.629 tpr1 0.041 | best single 0.580 @t=125 num 0.525 cat 0.598 | TSTR 0.863 WD 0.143 TV 0.168
+  tilt_l2@9000: joint-attack 0.654 tpr1 0.051 | best single 0.595 @t=75 num 0.529 cat 0.630 | TSTR 0.857 WD 0.128 TV 0.149
+  tilt_l2@12000: joint-attack 0.675 tpr1 0.051 | best single 0.595 @t=125 num 0.533 cat 0.647 | TSTR 0.871 WD 0.145 TV 0.105
+  tilt_l2@15000: joint-attack 0.683 tpr1 0.070 | best single 0.607 @t=75 num 0.540 cat 0.657 | TSTR 0.877 WD 0.118 TV 0.143
+  [tilt_l4] 15000 steps, 309s, loss 1.182
+  tilt_l4@6000: joint-attack 0.597 tpr1 0.018 | best single 0.563 @t=125 num 0.521 cat 0.572 | TSTR 0.852 WD 0.160 TV 0.317
+  tilt_l4@9000: joint-attack 0.605 tpr1 0.028 | best single 0.568 @t=75 num 0.521 cat 0.586 | TSTR 0.843 WD 0.165 TV 0.208
+  tilt_l4@12000: joint-attack 0.621 tpr1 0.018 | best single 0.570 @t=125 num 0.523 cat 0.607 | TSTR 0.863 WD 0.170 TV 0.237
+  tilt_l4@15000: joint-attack 0.643 tpr1 0.023 | best single 0.579 @t=125 num 0.530 cat 0.608 | TSTR 0.877 WD 0.143 TV 0.128
+  [tilt_l8] 15000 steps, 814s, loss 1.193
+  tilt_l8@6000: joint-attack 0.554 tpr1 0.010 | best single 0.550 @t=5 num 0.521 cat 0.546 | TSTR 0.860 WD 0.145 TV 0.224
+  tilt_l8@9000: joint-attack 0.553 tpr1 0.014 | best single 0.555 @t=75 num 0.525 cat 0.552 | TSTR 0.871 WD 0.175 TV 0.206
+  tilt_l8@12000: joint-attack 0.551 tpr1 0.008 | best single 0.547 @t=3 num 0.516 cat 0.550 | TSTR 0.868 WD 0.151 TV 0.164
+  tilt_l8@15000: joint-attack 0.556 tpr1 0.018 | best single 0.548 @t=125 num 0.521 cat 0.554 | TSTR 0.846 WD 0.223 TV 0.198
+  [hard_high] 15000 steps, 257s, loss 1.106
+  hard_high@6000: joint-attack 0.641 tpr1 0.046 | best single 0.582 @t=125 num 0.528 cat 0.609 | TSTR 0.861 WD 0.173 TV 0.167
+  hard_high@9000: joint-attack 0.669 tpr1 0.045 | best single 0.598 @t=75 num 0.531 cat 0.638 | TSTR 0.865 WD 0.106 TV 0.120
+  hard_high@12000: joint-attack 0.682 tpr1 0.059 | best single 0.601 @t=125 num 0.536 cat 0.645 | TSTR 0.880 WD 0.107 TV 0.136
+  hard_high@15000: joint-attack 0.701 tpr1 0.066 | best single 0.611 @t=100 num 0.541 cat 0.665 | TSTR 0.869 WD 0.125 TV 0.118
+saved results2/adult_s1.json
+== adult seed 2: tilt sweep; effective mass in high interval per config:
+   tilt_l1: 0.065 (uniform 0.133)
+   tilt_l2: 0.030 (uniform 0.133)
+   tilt_l4: 0.006 (uniform 0.133)
+   tilt_l8: 0.000 (uniform 0.133)
+   hard_high: 0.015 (uniform 0.133)
+  [tilt_l1] 15000 steps, 219s, loss 1.153
+  tilt_l1@6000: joint-attack 0.650 tpr1 0.035 | best single 0.587 @t=75 num 0.535 cat 0.620 | TSTR 0.866 WD 0.121 TV 0.136
+  tilt_l1@9000: joint-attack 0.666 tpr1 0.045 | best single 0.617 @t=100 num 0.542 cat 0.648 | TSTR 0.886 WD 0.116 TV 0.081
+  tilt_l1@12000: joint-attack 0.709 tpr1 0.079 | best single 0.629 @t=125 num 0.559 cat 0.673 | TSTR 0.884 WD 0.099 TV 0.096
+  tilt_l1@15000: joint-attack 0.727 tpr1 0.082 | best single 0.641 @t=100 num 0.558 cat 0.693 | TSTR 0.883 WD 0.094 TV 0.065
+  [tilt_l2] 15000 steps, 353s, loss 1.185
+  tilt_l2@6000: joint-attack 0.618 tpr1 0.027 | best single 0.573 @t=75 num 0.526 cat 0.603 | TSTR 0.844 WD 0.155 TV 0.314
+  tilt_l2@9000: joint-attack 0.634 tpr1 0.028 | best single 0.599 @t=100 num 0.529 cat 0.632 | TSTR 0.881 WD 0.107 TV 0.094
+  tilt_l2@12000: joint-attack 0.667 tpr1 0.055 | best single 0.596 @t=125 num 0.534 cat 0.631 | TSTR 0.838 WD 0.150 TV 0.124
+  tilt_l2@15000: joint-attack 0.699 tpr1 0.058 | best single 0.608 @t=100 num 0.533 cat 0.656 | TSTR 0.879 WD 0.123 TV 0.103
+  [tilt_l4] 15000 steps, 274s, loss 1.206
+  tilt_l4@6000: joint-attack 0.576 tpr1 0.016 | best single 0.558 @t=75 num 0.522 cat 0.575 | TSTR 0.859 WD 0.202 TV 0.401
+  tilt_l4@9000: joint-attack 0.589 tpr1 0.016 | best single 0.581 @t=100 num 0.527 cat 0.594 | TSTR 0.884 WD 0.141 TV 0.162
+  tilt_l4@12000: joint-attack 0.619 tpr1 0.030 | best single 0.573 @t=150 num 0.521 cat 0.596 | TSTR 0.851 WD 0.191 TV 0.179
+  tilt_l4@15000: joint-attack 0.624 tpr1 0.035 | best single 0.574 @t=125 num 0.522 cat 0.610 | TSTR 0.881 WD 0.163 TV 0.140
+  [tilt_l8] 15000 steps, 371s, loss 1.206
+  tilt_l8@6000: joint-attack 0.541 tpr1 0.015 | best single 0.542 @t=60 num 0.516 cat 0.542 | TSTR 0.865 WD 0.194 TV 0.243
+  tilt_l8@9000: joint-attack 0.524 tpr1 0.012 | best single 0.552 @t=10 num 0.521 cat 0.549 | TSTR 0.871 WD 0.183 TV 0.228
+  tilt_l8@12000: joint-attack 0.569 tpr1 0.010 | best single 0.548 @t=20 num 0.518 cat 0.555 | TSTR 0.831 WD 0.572 TV 0.518
+  tilt_l8@15000: joint-attack 0.568 tpr1 0.017 | best single 0.565 @t=8 num 0.525 cat 0.566 | TSTR 0.873 WD 0.160 TV 0.154
+  [hard_high] 15000 steps, 341s, loss 1.149
+  hard_high@6000: joint-attack 0.654 tpr1 0.034 | best single 0.580 @t=75 num 0.528 cat 0.623 | TSTR 0.865 WD 0.128 TV 0.138
+  hard_high@9000: joint-attack 0.665 tpr1 0.039 | best single 0.612 @t=100 num 0.533 cat 0.651 | TSTR 0.889 WD 0.097 TV 0.077
+  hard_high@12000: joint-attack 0.709 tpr1 0.066 | best single 0.623 @t=125 num 0.547 cat 0.678 | TSTR 0.882 WD 0.109 TV 0.107
+  hard_high@15000: joint-attack 0.727 tpr1 0.082 | best single 0.632 @t=125 num 0.548 cat 0.691 | TSTR 0.881 WD 0.089 TV 0.055
+saved results2/adult_s2.json
+== default seed 0: tilt sweep; effective mass in high interval per config:
+   tilt_l1: 0.085 (uniform 0.170)
+   tilt_l2: 0.040 (uniform 0.170)
+   tilt_l4: 0.008 (uniform 0.170)
+   tilt_l8: 0.000 (uniform 0.170)
+   hard_high: 0.020 (uniform 0.170)
+  [tilt_l1] 15000 steps, 54880s, loss 0.916
+  tilt_l1@6000: joint-attack 0.676 tpr1 0.030 | best single 0.611 @t=125 num 0.558 cat 0.629 | TSTR 0.702 WD 0.071 TV 0.083
+  tilt_l1@9000: joint-attack 0.731 tpr1 0.083 | best single 0.653 @t=100 num 0.591 cat 0.672 | TSTR 0.664 WD 0.083 TV 0.148
+  tilt_l1@12000: joint-attack 0.775 tpr1 0.099 | best single 0.685 @t=100 num 0.632 cat 0.697 | TSTR 0.679 WD 0.082 TV 0.074
+  tilt_l1@15000: joint-attack 0.786 tpr1 0.089 | best single 0.705 @t=125 num 0.635 cat 0.709 | TSTR 0.678 WD 0.098 TV 0.052
+  [tilt_l2] 15000 steps, 218s, loss 0.968
+  tilt_l2@6000: joint-attack 0.624 tpr1 0.021 | best single 0.577 @t=125 num 0.537 cat 0.598 | TSTR 0.694 WD 0.076 TV 0.104
+  tilt_l2@9000: joint-attack 0.677 tpr1 0.040 | best single 0.611 @t=125 num 0.555 cat 0.630 | TSTR 0.641 WD 0.081 TV 0.158
+  tilt_l2@12000: joint-attack 0.708 tpr1 0.058 | best single 0.628 @t=100 num 0.580 cat 0.648 | TSTR 0.666 WD 0.110 TV 0.081
+  tilt_l2@15000: joint-attack 0.723 tpr1 0.071 | best single 0.654 @t=125 num 0.584 cat 0.665 | TSTR 0.736 WD 0.099 TV 0.065
+  [tilt_l4] 15000 steps, 210s, loss 1.014
+  tilt_l4@6000: joint-attack 0.559 tpr1 0.014 | best single 0.549 @t=20 num 0.519 cat 0.560 | TSTR 0.729 WD 0.116 TV 0.080
+  tilt_l4@9000: joint-attack 0.606 tpr1 0.023 | best single 0.569 @t=125 num 0.531 cat 0.585 | TSTR 0.645 WD 0.124 TV 0.154
+  tilt_l4@12000: joint-attack 0.628 tpr1 0.034 | best single 0.574 @t=20 num 0.535 cat 0.592 | TSTR 0.624 WD 0.138 TV 0.123
+  tilt_l4@15000: joint-attack 0.634 tpr1 0.041 | best single 0.584 @t=125 num 0.535 cat 0.606 | TSTR 0.731 WD 0.102 TV 0.122
+  [tilt_l8] 15000 steps, 405s, loss 1.039
+  tilt_l8@6000: joint-attack 0.536 tpr1 0.011 | best single 0.537 @t=20 num 0.523 cat 0.538 | TSTR 0.728 WD 0.154 TV 0.109
+  tilt_l8@9000: joint-attack 0.567 tpr1 0.014 | best single 0.545 @t=75 num 0.519 cat 0.549 | TSTR 0.716 WD 0.149 TV 0.103
+  tilt_l8@12000: joint-attack 0.562 tpr1 0.012 | best single 0.552 @t=20 num 0.527 cat 0.555 | TSTR 0.703 WD 0.151 TV 0.143
+  tilt_l8@15000: joint-attack 0.570 tpr1 0.018 | best single 0.557 @t=1 num 0.527 cat 0.561 | TSTR 0.749 WD 0.120 TV 0.079
+  [hard_high] 15000 steps, 362s, loss 0.936
+  hard_high@6000: joint-attack 0.652 tpr1 0.033 | best single 0.597 @t=125 num 0.541 cat 0.621 | TSTR 0.706 WD 0.060 TV 0.056
+  hard_high@9000: joint-attack 0.702 tpr1 0.049 | best single 0.631 @t=125 num 0.568 cat 0.652 | TSTR 0.692 WD 0.083 TV 0.115
+  hard_high@12000: joint-attack 0.743 tpr1 0.050 | best single 0.658 @t=100 num 0.598 cat 0.669 | TSTR 0.715 WD 0.081 TV 0.080
+  hard_high@15000: joint-attack 0.752 tpr1 0.062 | best single 0.673 @t=125 num 0.602 cat 0.689 | TSTR 0.717 WD 0.086 TV 0.049
+saved results2/default_s0.json
+== default seed 1: tilt sweep; effective mass in high interval per config:
+   tilt_l1: 0.063 (uniform 0.133)
+   tilt_l2: 0.028 (uniform 0.133)
+   tilt_l4: 0.005 (uniform 0.133)
+   tilt_l8: 0.000 (uniform 0.133)
+   hard_high: 0.015 (uniform 0.133)
+  [tilt_l1] 15000 steps, 262s, loss 0.975
+  tilt_l1@6000: joint-attack 0.669 tpr1 0.034 | best single 0.609 @t=125 num 0.565 cat 0.631 | TSTR 0.737 WD 0.077 TV 0.112
+  tilt_l1@9000: joint-attack 0.729 tpr1 0.075 | best single 0.647 @t=125 num 0.593 cat 0.671 | TSTR 0.732 WD 0.074 TV 0.080
+  tilt_l1@12000: joint-attack 0.773 tpr1 0.096 | best single 0.672 @t=125 num 0.620 cat 0.718 | TSTR 0.748 WD 0.100 TV 0.088
+  tilt_l1@15000: joint-attack 0.806 tpr1 0.126 | best single 0.701 @t=125 num 0.642 cat 0.734 | TSTR 0.739 WD 0.098 TV 0.072
+  [tilt_l2] 15000 steps, 230s, loss 1.041
+  tilt_l2@6000: joint-attack 0.607 tpr1 0.030 | best single 0.580 @t=75 num 0.544 cat 0.591 | TSTR 0.738 WD 0.077 TV 0.081
+  tilt_l2@9000: joint-attack 0.658 tpr1 0.041 | best single 0.605 @t=125 num 0.559 cat 0.620 | TSTR 0.738 WD 0.076 TV 0.094
+  tilt_l2@12000: joint-attack 0.708 tpr1 0.077 | best single 0.626 @t=125 num 0.580 cat 0.659 | TSTR 0.698 WD 0.102 TV 0.123
+  tilt_l2@15000: joint-attack 0.725 tpr1 0.064 | best single 0.651 @t=125 num 0.587 cat 0.673 | TSTR 0.717 WD 0.103 TV 0.082
+  [tilt_l4] 15000 steps, 234s, loss 1.065
+  tilt_l4@6000: joint-attack 0.533 tpr1 0.020 | best single 0.552 @t=2 num 0.523 cat 0.556 | TSTR 0.737 WD 0.145 TV 0.159
+  tilt_l4@9000: joint-attack 0.577 tpr1 0.013 | best single 0.563 @t=5 num 0.533 cat 0.570 | TSTR 0.740 WD 0.088 TV 0.128
+  tilt_l4@12000: joint-attack 0.631 tpr1 0.022 | best single 0.584 @t=30 num 0.550 cat 0.594 | TSTR 0.726 WD 0.127 TV 0.159
+  tilt_l4@15000: joint-attack 0.629 tpr1 0.024 | best single 0.591 @t=60 num 0.549 cat 0.607 | TSTR 0.737 WD 0.121 TV 0.116
+  [tilt_l8] 15000 steps, 245s, loss 1.071
+  tilt_l8@6000: joint-attack 0.492 tpr1 0.017 | best single 0.530 @t=20 num 0.516 cat 0.534 | TSTR 0.726 WD 0.179 TV 0.160
+  tilt_l8@9000: joint-attack 0.529 tpr1 0.013 | best single 0.535 @t=5 num 0.516 cat 0.537 | TSTR 0.724 WD 0.125 TV 0.083
+  tilt_l8@12000: joint-attack 0.551 tpr1 0.008 | best single 0.547 @t=50 num 0.526 cat 0.553 | TSTR 0.754 WD 0.146 TV 0.100
+  tilt_l8@15000: joint-attack 0.549 tpr1 0.010 | best single 0.546 @t=1 num 0.518 cat 0.555 | TSTR 0.753 WD 0.151 TV 0.121
+  [hard_high] 15000 steps, 234s, loss 0.973
+  hard_high@6000: joint-attack 0.671 tpr1 0.041 | best single 0.611 @t=125 num 0.560 cat 0.632 | TSTR 0.715 WD 0.074 TV 0.116
+  hard_high@9000: joint-attack 0.725 tpr1 0.075 | best single 0.648 @t=125 num 0.579 cat 0.673 | TSTR 0.739 WD 0.074 TV 0.070
+  hard_high@12000: joint-attack 0.771 tpr1 0.099 | best single 0.673 @t=125 num 0.599 cat 0.703 | TSTR 0.729 WD 0.099 TV 0.074
+  hard_high@15000: joint-attack 0.802 tpr1 0.140 | best single 0.697 @t=125 num 0.625 cat 0.727 | TSTR 0.701 WD 0.083 TV 0.064
+saved results2/default_s1.json
+== default seed 2: tilt sweep; effective mass in high interval per config:
+   tilt_l1: 0.051 (uniform 0.110)
+   tilt_l2: 0.022 (uniform 0.110)
+   tilt_l4: 0.003 (uniform 0.110)
+   tilt_l8: 0.000 (uniform 0.110)
+   hard_high: 0.012 (uniform 0.110)
+  [tilt_l1] 15000 steps, 227s, loss 1.001
+  tilt_l1@6000: joint-attack 0.662 tpr1 0.037 | best single 0.615 @t=40 num 0.582 cat 0.622 | TSTR 0.735 WD 0.096 TV 0.096
+  tilt_l1@9000: joint-attack 0.709 tpr1 0.071 | best single 0.652 @t=100 num 0.611 cat 0.662 | TSTR 0.759 WD 0.075 TV 0.100
+  tilt_l1@12000: joint-attack 0.774 tpr1 0.092 | best single 0.688 @t=125 num 0.631 cat 0.685 | TSTR 0.746 WD 0.085 TV 0.051
+  tilt_l1@15000: joint-attack 0.787 tpr1 0.114 | best single 0.717 @t=75 num 0.669 cat 0.707 | TSTR 0.760 WD 0.049 TV 0.045
+  [tilt_l2] 15000 steps, 256s, loss 1.038
+  tilt_l2@6000: joint-attack 0.605 tpr1 0.021 | best single 0.590 @t=100 num 0.557 cat 0.597 | TSTR 0.722 WD 0.118 TV 0.139
+  tilt_l2@9000: joint-attack 0.649 tpr1 0.024 | best single 0.611 @t=75 num 0.574 cat 0.618 | TSTR 0.743 WD 0.099 TV 0.139
+  tilt_l2@12000: joint-attack 0.705 tpr1 0.047 | best single 0.642 @t=125 num 0.592 cat 0.653 | TSTR 0.741 WD 0.098 TV 0.075
+  tilt_l2@15000: joint-attack 0.709 tpr1 0.057 | best single 0.660 @t=125 num 0.605 cat 0.664 | TSTR 0.750 WD 0.131 TV 0.072
+  [tilt_l4] 15000 steps, 213s, loss 1.072
+  tilt_l4@6000: joint-attack 0.570 tpr1 0.011 | best single 0.570 @t=5 num 0.544 cat 0.564 | TSTR 0.742 WD 0.149 TV 0.127
+  tilt_l4@9000: joint-attack 0.584 tpr1 0.016 | best single 0.578 @t=8 num 0.550 cat 0.579 | TSTR 0.757 WD 0.103 TV 0.148
+  tilt_l4@12000: joint-attack 0.610 tpr1 0.019 | best single 0.584 @t=60 num 0.548 cat 0.603 | TSTR 0.753 WD 0.077 TV 0.132
+  tilt_l4@15000: joint-attack 0.620 tpr1 0.019 | best single 0.596 @t=125 num 0.556 cat 0.610 | TSTR 0.741 WD 0.196 TV 0.107
+  [tilt_l8] 15000 steps, 212s, loss 1.074
+  tilt_l8@6000: joint-attack 0.536 tpr1 0.011 | best single 0.550 @t=5 num 0.538 cat 0.539 | TSTR 0.753 WD 0.190 TV 0.115
+  tilt_l8@9000: joint-attack 0.545 tpr1 0.011 | best single 0.555 @t=8 num 0.539 cat 0.546 | TSTR 0.703 WD 0.136 TV 0.161
+  tilt_l8@12000: joint-attack 0.549 tpr1 0.010 | best single 0.554 @t=8 num 0.533 cat 0.551 | TSTR 0.736 WD 0.188 TV 0.110
+  tilt_l8@15000: joint-attack 0.568 tpr1 0.011 | best single 0.563 @t=15 num 0.534 cat 0.559 | TSTR 0.750 WD 0.200 TV 0.102
+  [hard_high] 15000 steps, 232s, loss 0.982
+  hard_high@6000: joint-attack 0.679 tpr1 0.056 | best single 0.626 @t=100 num 0.585 cat 0.636 | TSTR 0.735 WD 0.091 TV 0.080
+  hard_high@9000: joint-attack 0.728 tpr1 0.067 | best single 0.665 @t=150 num 0.611 cat 0.688 | TSTR 0.751 WD 0.067 TV 0.078
+  hard_high@12000: joint-attack 0.787 tpr1 0.116 | best single 0.701 @t=125 num 0.633 cat 0.706 | TSTR 0.754 WD 0.080 TV 0.063
+  hard_high@15000: joint-attack 0.804 tpr1 0.146 | best single 0.733 @t=125 num 0.662 cat 0.734 | TSTR 0.748 WD 0.061 TV 0.075
+saved results2/default_s2.json
+ALL DONE

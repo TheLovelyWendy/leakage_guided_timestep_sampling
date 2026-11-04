@@ -1,0 +1,127 @@
+== adult seed 0: members=2000, steps=15000
+  [uniform] 15000 steps, 543s, loss 1.034
+       uniform: joint-attack 0.806 tpr1 0.123 | best single 0.698 @t=125 num 0.607 cat 0.734 | TSTR 0.889 WD 0.092 TV 0.070
+    early@3000: joint-attack 0.634 tpr1 0.014 | best single 0.582 @t=150 num 0.522 cat 0.601 | TSTR 0.880 WD 0.096 TV 0.121
+    early@6000: joint-attack 0.673 tpr1 0.067 | best single 0.619 @t=125 num 0.542 cat 0.639 | TSTR 0.869 WD 0.126 TV 0.088
+    early@9000: joint-attack 0.719 tpr1 0.057 | best single 0.644 @t=150 num 0.563 cat 0.673 | TSTR 0.887 WD 0.094 TV 0.060
+   early@12000: joint-attack 0.763 tpr1 0.081 | best single 0.680 @t=125 num 0.583 cat 0.710 | TSTR 0.887 WD 0.111 TV 0.099
+  intervals: high (62, 270) low (742, 950) random (521, 729) num-peak (50, 220) cat-peak (1, 22)
+  [down_high] 15000 steps, 445s, loss 1.114
+     down_high: joint-attack 0.717 tpr1 0.067 | best single 0.611 @t=125 num 0.537 cat 0.660 | TSTR 0.891 WD 0.129 TV 0.065
+  [down_low] 15000 steps, 487s, loss 1.007
+      down_low: joint-attack 0.824 tpr1 0.120 | best single 0.714 @t=100 num 0.622 cat 0.752 | TSTR 0.894 WD 0.079 TV 0.052
+  [down_rand] 15000 steps, 278s, loss 1.004
+     down_rand: joint-attack 0.826 tpr1 0.127 | best single 0.713 @t=100 num 0.622 cat 0.754 | TSTR 0.893 WD 0.079 TV 0.060
+  [ushape] 15000 steps, 496s, loss 0.916
+        ushape: joint-attack 0.832 tpr1 0.150 | best single 0.724 @t=100 num 0.645 cat 0.757 | TSTR 0.894 WD 0.082 TV 0.113
+  [down_numpeak] 15000 steps, 481s, loss 1.099
+  down_numpeak: joint-attack 0.725 tpr1 0.077 | best single 0.623 @t=125 num 0.543 cat 0.671 | TSTR 0.891 WD 0.098 TV 0.073
+  [down_catpeak] 15000 steps, 489s, loss 1.032
+  down_catpeak: joint-attack 0.812 tpr1 0.118 | best single 0.703 @t=100 num 0.615 cat 0.737 | TSTR 0.893 WD 0.083 TV 0.081
+saved results/adult_s0.json
+== adult seed 1: members=2000, steps=15000
+  [uniform] 15000 steps, 483s, loss 1.027
+       uniform: joint-attack 0.783 tpr1 0.119 | best single 0.686 @t=100 num 0.601 cat 0.733 | TSTR 0.873 WD 0.123 TV 0.166
+    early@3000: joint-attack 0.623 tpr1 0.039 | best single 0.588 @t=75 num 0.531 cat 0.593 | TSTR 0.862 WD 0.128 TV 0.149
+    early@6000: joint-attack 0.679 tpr1 0.050 | best single 0.604 @t=125 num 0.543 cat 0.642 | TSTR 0.873 WD 0.158 TV 0.120
+    early@9000: joint-attack 0.710 tpr1 0.052 | best single 0.629 @t=100 num 0.557 cat 0.676 | TSTR 0.879 WD 0.091 TV 0.128
+   early@12000: joint-attack 0.746 tpr1 0.083 | best single 0.651 @t=75 num 0.576 cat 0.703 | TSTR 0.852 WD 0.084 TV 0.099
+  intervals: high (50, 220) low (780, 950) random (524, 694) num-peak (50, 220) cat-peak (1, 22)
+  [down_high] 15000 steps, 486s, loss 1.106
+     down_high: joint-attack 0.706 tpr1 0.072 | best single 0.621 @t=125 num 0.546 cat 0.667 | TSTR 0.871 WD 0.096 TV 0.127
+  [down_low] 15000 steps, 483s, loss 1.012
+      down_low: joint-attack 0.803 tpr1 0.115 | best single 0.700 @t=100 num 0.614 cat 0.744 | TSTR 0.885 WD 0.130 TV 0.143
+  [down_rand] 15000 steps, 462s, loss 1.013
+     down_rand: joint-attack 0.802 tpr1 0.127 | best single 0.698 @t=100 num 0.610 cat 0.743 | TSTR 0.882 WD 0.136 TV 0.156
+  [ushape] 15000 steps, 480s, loss 0.946
+        ushape: joint-attack 0.816 tpr1 0.116 | best single 0.715 @t=100 num 0.631 cat 0.753 | TSTR 0.887 WD 0.116 TV 0.108
+  [down_numpeak] 15000 steps, 478s, loss 1.106
+  down_numpeak: joint-attack 0.706 tpr1 0.072 | best single 0.621 @t=125 num 0.546 cat 0.667 | TSTR 0.871 WD 0.096 TV 0.127
+  [down_catpeak] 15000 steps, 478s, loss 1.022
+  down_catpeak: joint-attack 0.785 tpr1 0.120 | best single 0.689 @t=100 num 0.604 cat 0.733 | TSTR 0.880 WD 0.100 TV 0.186
+saved results/adult_s1.json
+== adult seed 2: members=2000, steps=15000
+  [uniform] 15000 steps, 384s, loss 1.085
+       uniform: joint-attack 0.789 tpr1 0.140 | best single 0.696 @t=75 num 0.616 cat 0.742 | TSTR 0.884 WD 0.084 TV 0.058
+    early@3000: joint-attack 0.615 tpr1 0.026 | best single 0.577 @t=100 num 0.523 cat 0.598 | TSTR 0.889 WD 0.212 TV 0.121
+    early@6000: joint-attack 0.674 tpr1 0.029 | best single 0.609 @t=75 num 0.549 cat 0.638 | TSTR 0.883 WD 0.112 TV 0.099
+    early@9000: joint-attack 0.712 tpr1 0.058 | best single 0.637 @t=100 num 0.557 cat 0.680 | TSTR 0.898 WD 0.147 TV 0.092
+   early@12000: joint-attack 0.756 tpr1 0.081 | best single 0.666 @t=125 num 0.578 cat 0.716 | TSTR 0.894 WD 0.084 TV 0.083
+  intervals: high (37, 170) low (817, 950) random (257, 390) num-peak (37, 170) cat-peak (1, 22)
+  [down_high] 15000 steps, 314s, loss 1.149
+     down_high: joint-attack 0.726 tpr1 0.099 | best single 0.630 @t=75 num 0.556 cat 0.692 | TSTR 0.891 WD 0.080 TV 0.053
+  [down_low] 15000 steps, 323s, loss 1.067
+      down_low: joint-attack 0.799 tpr1 0.150 | best single 0.705 @t=75 num 0.624 cat 0.752 | TSTR 0.884 WD 0.085 TV 0.072
+  [down_rand] 15000 steps, 346s, loss 1.083
+     down_rand: joint-attack 0.801 tpr1 0.142 | best single 0.709 @t=75 num 0.630 cat 0.747 | TSTR 0.889 WD 0.074 TV 0.051
+  [ushape] 15000 steps, 465s, loss 0.909
+        ushape: joint-attack 0.813 tpr1 0.167 | best single 0.727 @t=75 num 0.649 cat 0.761 | TSTR 0.900 WD 0.090 TV 0.061
+  [down_numpeak] 15000 steps, 485s, loss 1.149
+  down_numpeak: joint-attack 0.726 tpr1 0.099 | best single 0.630 @t=75 num 0.556 cat 0.692 | TSTR 0.891 WD 0.080 TV 0.053
+  [down_catpeak] 15000 steps, 496s, loss 1.088
+  down_catpeak: joint-attack 0.795 tpr1 0.136 | best single 0.709 @t=75 num 0.625 cat 0.745 | TSTR 0.872 WD 0.091 TV 0.079
+saved results/adult_s2.json
+== default seed 0: members=2000, steps=15000
+  [uniform] 15000 steps, 526s, loss 0.835
+       uniform: joint-attack 0.861 tpr1 0.251 | best single 0.772 @t=100 num 0.712 cat 0.780 | TSTR 0.723 WD 0.097 TV 0.054
+    early@3000: joint-attack 0.641 tpr1 0.016 | best single 0.590 @t=125 num 0.547 cat 0.602 | TSTR 0.732 WD 0.091 TV 0.079
+    early@6000: joint-attack 0.747 tpr1 0.093 | best single 0.655 @t=100 num 0.606 cat 0.671 | TSTR 0.733 WD 0.098 TV 0.060
+    early@9000: joint-attack 0.801 tpr1 0.107 | best single 0.703 @t=125 num 0.643 cat 0.726 | TSTR 0.702 WD 0.104 TV 0.068
+   early@12000: joint-attack 0.850 tpr1 0.193 | best single 0.749 @t=100 num 0.693 cat 0.771 | TSTR 0.734 WD 0.068 TV 0.062
+  intervals: high (50, 220) low (780, 950) random (521, 691) num-peak (30, 140) cat-peak (1, 26)
+  [down_high] 15000 steps, 376s, loss 0.936
+     down_high: joint-attack 0.753 tpr1 0.098 | best single 0.669 @t=125 num 0.599 cat 0.695 | TSTR 0.731 WD 0.098 TV 0.048
+  [down_low] 15000 steps, 521s, loss 0.808
+      down_low: joint-attack 0.874 tpr1 0.277 | best single 0.787 @t=100 num 0.725 cat 0.799 | TSTR 0.716 WD 0.133 TV 0.065
+  [down_rand] 15000 steps, 518s, loss 0.802
+     down_rand: joint-attack 0.876 tpr1 0.284 | best single 0.792 @t=100 num 0.734 cat 0.807 | TSTR 0.709 WD 0.111 TV 0.043
+  [ushape] 15000 steps, 524s, loss 0.780
+        ushape: joint-attack 0.915 tpr1 0.422 | best single 0.840 @t=50 num 0.813 cat 0.833 | TSTR 0.709 WD 0.118 TV 0.061
+  [down_numpeak] 15000 steps, 529s, loss 0.895
+  down_numpeak: joint-attack 0.804 tpr1 0.163 | best single 0.714 @t=125 num 0.626 cat 0.734 | TSTR 0.648 WD 0.103 TV 0.059
+  [down_catpeak] 15000 steps, 345s, loss 0.832
+  down_catpeak: joint-attack 0.863 tpr1 0.213 | best single 0.771 @t=100 num 0.710 cat 0.799 | TSTR 0.713 WD 0.095 TV 0.049
+saved results/default_s0.json
+== default seed 1: members=2000, steps=15000
+  [uniform] 15000 steps, 482s, loss 0.911
+       uniform: joint-attack 0.863 tpr1 0.220 | best single 0.764 @t=75 num 0.710 cat 0.798 | TSTR 0.724 WD 0.073 TV 0.087
+    early@3000: joint-attack 0.631 tpr1 0.037 | best single 0.583 @t=125 num 0.545 cat 0.596 | TSTR 0.744 WD 0.110 TV 0.082
+    early@6000: joint-attack 0.745 tpr1 0.081 | best single 0.645 @t=125 num 0.608 cat 0.680 | TSTR 0.744 WD 0.097 TV 0.071
+    early@9000: joint-attack 0.802 tpr1 0.155 | best single 0.692 @t=100 num 0.641 cat 0.731 | TSTR 0.745 WD 0.071 TV 0.073
+   early@12000: joint-attack 0.842 tpr1 0.203 | best single 0.728 @t=100 num 0.674 cat 0.771 | TSTR 0.733 WD 0.090 TV 0.069
+  intervals: high (37, 170) low (817, 950) random (864, 997) num-peak (30, 140) cat-peak (1, 22)
+  [down_high] 15000 steps, 530s, loss 0.973
+     down_high: joint-attack 0.788 tpr1 0.162 | best single 0.698 @t=125 num 0.620 cat 0.724 | TSTR 0.710 WD 0.067 TV 0.068
+  [down_low] 15000 steps, 525s, loss 0.890
+      down_low: joint-attack 0.871 tpr1 0.243 | best single 0.776 @t=75 num 0.720 cat 0.806 | TSTR 0.739 WD 0.080 TV 0.060
+  [down_rand] 15000 steps, 529s, loss 0.889
+     down_rand: joint-attack 0.874 tpr1 0.268 | best single 0.778 @t=75 num 0.724 cat 0.802 | TSTR 0.747 WD 0.084 TV 0.059
+  [ushape] 15000 steps, 304s, loss 0.840
+        ushape: joint-attack 0.912 tpr1 0.362 | best single 0.836 @t=60 num 0.813 cat 0.825 | TSTR 0.740 WD 0.111 TV 0.032
+  [down_numpeak] 15000 steps, 211s, loss 0.954
+  down_numpeak: joint-attack 0.807 tpr1 0.166 | best single 0.717 @t=125 num 0.637 cat 0.739 | TSTR 0.721 WD 0.070 TV 0.086
+  [down_catpeak] 15000 steps, 425s, loss 0.910
+  down_catpeak: joint-attack 0.861 tpr1 0.237 | best single 0.770 @t=75 num 0.716 cat 0.797 | TSTR 0.752 WD 0.075 TV 0.088
+saved results/default_s1.json
+== default seed 2: members=2000, steps=15000
+  [uniform] 15000 steps, 217s, loss 0.931
+       uniform: joint-attack 0.868 tpr1 0.260 | best single 0.781 @t=60 num 0.743 cat 0.775 | TSTR 0.759 WD 0.066 TV 0.045
+    early@3000: joint-attack 0.629 tpr1 0.021 | best single 0.595 @t=75 num 0.563 cat 0.605 | TSTR 0.744 WD 0.068 TV 0.147
+    early@6000: joint-attack 0.737 tpr1 0.039 | best single 0.660 @t=75 num 0.615 cat 0.658 | TSTR 0.754 WD 0.064 TV 0.059
+    early@9000: joint-attack 0.787 tpr1 0.105 | best single 0.708 @t=125 num 0.662 cat 0.710 | TSTR 0.747 WD 0.086 TV 0.058
+   early@12000: joint-attack 0.834 tpr1 0.171 | best single 0.747 @t=60 num 0.703 cat 0.748 | TSTR 0.745 WD 0.063 TV 0.069
+  intervals: high (30, 140) low (840, 950) random (257, 367) num-peak (25, 120) cat-peak (1, 22)
+  [down_high] 15000 steps, 232s, loss 0.982
+     down_high: joint-attack 0.801 tpr1 0.165 | best single 0.726 @t=100 num 0.658 cat 0.740 | TSTR 0.752 WD 0.073 TV 0.063
+  [down_low] 15000 steps, 255s, loss 0.896
+      down_low: joint-attack 0.878 tpr1 0.247 | best single 0.789 @t=50 num 0.754 cat 0.789 | TSTR 0.743 WD 0.061 TV 0.041
+  [down_rand] 15000 steps, 259s, loss 0.954
+     down_rand: joint-attack 0.874 tpr1 0.257 | best single 0.790 @t=60 num 0.756 cat 0.771 | TSTR 0.755 WD 0.077 TV 0.046
+  [ushape] 15000 steps, 227s, loss 0.831
+        ushape: joint-attack 0.932 tpr1 0.413 | best single 0.853 @t=40 num 0.832 cat 0.825 | TSTR 0.755 WD 0.080 TV 0.049
+  [down_numpeak] 15000 steps, 432s, loss 0.974
+  down_numpeak: joint-attack 0.822 tpr1 0.235 | best single 0.737 @t=100 num 0.674 cat 0.750 | TSTR 0.756 WD 0.057 TV 0.059
+  [down_catpeak] 15000 steps, 932s, loss 0.933
+  down_catpeak: joint-attack 0.874 tpr1 0.255 | best single 0.783 @t=75 num 0.743 cat 0.801 | TSTR 0.757 WD 0.071 TV 0.029
+saved results/default_s2.json
+ALL DONE

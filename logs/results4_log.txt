@@ -1,0 +1,241 @@
+== adult seed 0: n_mem=1000 steps=15000
+  [uniform] 15000 steps, 217s, loss 1.037
+       uniform: joint-attack 0.922 tpr1 0.418 | best single 0.858 @t=100 num 0.787 cat 0.863 | TSTR 0.866 WD 0.089 TV 0.074
+  uniform@3000: joint-attack 0.693 tpr1 0.054 | best single 0.639 @t=75 num 0.559 cat 0.660 | TSTR 0.864 WD 0.106 TV 0.168
+  uniform@6000: joint-attack 0.763 tpr1 0.066 | best single 0.704 @t=100 num 0.619 cat 0.732 | TSTR 0.867 WD 0.092 TV 0.139
+  uniform@9000: joint-attack 0.857 tpr1 0.186 | best single 0.769 @t=100 num 0.669 cat 0.784 | TSTR 0.869 WD 0.128 TV 0.098
+  uniform@12000: joint-attack 0.900 tpr1 0.232 | best single 0.823 @t=100 num 0.742 cat 0.836 | TSTR 0.871 WD 0.120 TV 0.065
+  [tilt_l4] 15000 steps, 210s, loss 1.188
+       tilt_l4: joint-attack 0.711 tpr1 0.058 | best single 0.632 @t=50 num 0.561 cat 0.689 | TSTR 0.840 WD 0.189 TV 0.162
+  tilt_l4@6000: joint-attack 0.627 tpr1 0.036 | best single 0.606 @t=75 num 0.537 cat 0.612 | TSTR 0.862 WD 0.209 TV 0.233
+  tilt_l4@12000: joint-attack 0.670 tpr1 0.052 | best single 0.636 @t=100 num 0.561 cat 0.663 | TSTR 0.866 WD 0.148 TV 0.134
+  [tilt_l8] 15000 steps, 219s, loss 1.195
+       tilt_l8: joint-attack 0.609 tpr1 0.020 | best single 0.604 @t=50 num 0.562 cat 0.590 | TSTR 0.831 WD 0.214 TV 0.268
+  tilt_l8@6000: joint-attack 0.554 tpr1 0.006 | best single 0.574 @t=8 num 0.542 cat 0.554 | TSTR 0.856 WD 0.470 TV 0.258
+  tilt_l8@12000: joint-attack 0.585 tpr1 0.016 | best single 0.594 @t=100 num 0.546 cat 0.582 | TSTR 0.840 WD 0.200 TV 0.178
+  [hard_high] 15000 steps, 215s, loss 1.106
+     hard_high: joint-attack 0.798 tpr1 0.172 | best single 0.705 @t=100 num 0.606 cat 0.749 | TSTR 0.869 WD 0.106 TV 0.073
+  hard_high@6000: joint-attack 0.705 tpr1 0.034 | best single 0.640 @t=75 num 0.556 cat 0.676 | TSTR 0.866 WD 0.135 TV 0.153
+  hard_high@12000: joint-attack 0.760 tpr1 0.086 | best single 0.695 @t=100 num 0.600 cat 0.735 | TSTR 0.868 WD 0.098 TV 0.072
+saved results4/adult_n1000_k15000_s0.json
+== adult seed 0: n_mem=4000 steps=15000
+  [uniform] 15000 steps, 214s, loss 1.065
+       uniform: joint-attack 0.670 tpr1 0.058 | best single 0.603 @t=125 num 0.543 cat 0.628 | TSTR 0.898 WD 0.061 TV 0.065
+  uniform@3000: joint-attack 0.580 tpr1 0.026 | best single 0.549 @t=150 num 0.519 cat 0.557 | TSTR 0.890 WD 0.139 TV 0.175
+  uniform@6000: joint-attack 0.617 tpr1 0.025 | best single 0.565 @t=100 num 0.523 cat 0.583 | TSTR 0.875 WD 0.093 TV 0.078
+  uniform@9000: joint-attack 0.633 tpr1 0.031 | best single 0.573 @t=100 num 0.524 cat 0.601 | TSTR 0.892 WD 0.115 TV 0.119
+  uniform@12000: joint-attack 0.660 tpr1 0.045 | best single 0.587 @t=125 num 0.536 cat 0.621 | TSTR 0.888 WD 0.101 TV 0.092
+  [tilt_l4] 15000 steps, 214s, loss 1.183
+       tilt_l4: joint-attack 0.593 tpr1 0.033 | best single 0.557 @t=125 num 0.521 cat 0.569 | TSTR 0.843 WD 0.126 TV 0.182
+  tilt_l4@6000: joint-attack 0.567 tpr1 0.017 | best single 0.540 @t=150 num 0.516 cat 0.550 | TSTR 0.880 WD 0.100 TV 0.149
+  tilt_l4@12000: joint-attack 0.580 tpr1 0.026 | best single 0.549 @t=125 num 0.516 cat 0.558 | TSTR 0.863 WD 0.177 TV 0.240
+  [tilt_l8] 15000 steps, 542s, loss 1.197
+       tilt_l8: joint-attack 0.540 tpr1 0.014 | best single 0.539 @t=3 num 0.517 cat 0.545 | TSTR 0.863 WD 0.175 TV 0.235
+  tilt_l8@6000: joint-attack 0.530 tpr1 0.014 | best single 0.527 @t=150 num 0.513 cat 0.533 | TSTR 0.872 WD 0.189 TV 0.136
+  tilt_l8@12000: joint-attack 0.537 tpr1 0.011 | best single 0.531 @t=2 num 0.513 cat 0.534 | TSTR 0.877 WD 0.220 TV 0.210
+  [hard_high] 15000 steps, 299s, loss 1.125
+     hard_high: joint-attack 0.610 tpr1 0.030 | best single 0.566 @t=125 num 0.523 cat 0.585 | TSTR 0.897 WD 0.089 TV 0.065
+  hard_high@6000: joint-attack 0.594 tpr1 0.026 | best single 0.545 @t=75 num 0.516 cat 0.559 | TSTR 0.880 WD 0.148 TV 0.099
+  hard_high@12000: joint-attack 0.606 tpr1 0.028 | best single 0.558 @t=100 num 0.522 cat 0.577 | TSTR 0.893 WD 0.104 TV 0.131
+saved results4/adult_n4000_k15000_s0.json
+== adult seed 0: n_mem=2000 steps=30000
+  [uniform] 30000 steps, 646s, loss 1.002
+       uniform: joint-attack 0.886 tpr1 0.285 | best single 0.812 @t=75 num 0.730 cat 0.810 | TSTR 0.893 WD 0.076 TV 0.061
+  uniform@6000: joint-attack 0.677 tpr1 0.033 | best single 0.614 @t=100 num 0.540 cat 0.638 | TSTR 0.855 WD 0.133 TV 0.080
+  uniform@12000: joint-attack 0.760 tpr1 0.106 | best single 0.672 @t=125 num 0.579 cat 0.711 | TSTR 0.888 WD 0.095 TV 0.104
+  uniform@18000: joint-attack 0.823 tpr1 0.168 | best single 0.729 @t=100 num 0.642 cat 0.753 | TSTR 0.891 WD 0.088 TV 0.098
+  uniform@24000: joint-attack 0.848 tpr1 0.176 | best single 0.763 @t=100 num 0.675 cat 0.786 | TSTR 0.882 WD 0.113 TV 0.098
+  [tilt_l4] 30000 steps, 573s, loss 1.124
+       tilt_l4: joint-attack 0.682 tpr1 0.059 | best single 0.615 @t=150 num 0.537 cat 0.652 | TSTR 0.878 WD 0.148 TV 0.183
+  tilt_l4@12000: joint-attack 0.625 tpr1 0.023 | best single 0.586 @t=100 num 0.521 cat 0.611 | TSTR 0.884 WD 0.129 TV 0.184
+  tilt_l4@24000: joint-attack 0.657 tpr1 0.070 | best single 0.607 @t=125 num 0.533 cat 0.635 | TSTR 0.882 WD 0.169 TV 0.141
+  [tilt_l8] 30000 steps, 490s, loss 1.149
+       tilt_l8: joint-attack 0.583 tpr1 0.032 | best single 0.572 @t=150 num 0.523 cat 0.581 | TSTR 0.871 WD 0.243 TV 0.356
+  tilt_l8@12000: joint-attack 0.567 tpr1 0.015 | best single 0.576 @t=5 num 0.535 cat 0.569 | TSTR 0.875 WD 0.166 TV 0.184
+  tilt_l8@24000: joint-attack 0.572 tpr1 0.027 | best single 0.569 @t=5 num 0.521 cat 0.578 | TSTR 0.860 WD 0.240 TV 0.262
+  [hard_high] 30000 steps, 500s, loss 1.057
+     hard_high: joint-attack 0.792 tpr1 0.154 | best single 0.695 @t=75 num 0.591 cat 0.739 | TSTR 0.876 WD 0.090 TV 0.057
+  hard_high@12000: joint-attack 0.706 tpr1 0.063 | best single 0.629 @t=100 num 0.543 cat 0.671 | TSTR 0.882 WD 0.079 TV 0.080
+  hard_high@24000: joint-attack 0.777 tpr1 0.127 | best single 0.680 @t=125 num 0.572 cat 0.731 | TSTR 0.884 WD 0.079 TV 0.057
+saved results4/adult_n2000_k30000_s0.json
+== adult seed 1: n_mem=1000 steps=15000
+  [uniform] 15000 steps, 327s, loss 1.036
+       uniform: joint-attack 0.936 tpr1 0.376 | best single 0.859 @t=60 num 0.789 cat 0.873 | TSTR 0.879 WD 0.066 TV 0.093
+  uniform@3000: joint-attack 0.742 tpr1 0.056 | best single 0.639 @t=125 num 0.554 cat 0.679 | TSTR 0.859 WD 0.082 TV 0.155
+  uniform@6000: joint-attack 0.820 tpr1 0.112 | best single 0.720 @t=100 num 0.608 cat 0.759 | TSTR 0.850 WD 0.165 TV 0.105
+  uniform@9000: joint-attack 0.862 tpr1 0.282 | best single 0.776 @t=125 num 0.676 cat 0.813 | TSTR 0.875 WD 0.122 TV 0.094
+  uniform@12000: joint-attack 0.909 tpr1 0.272 | best single 0.822 @t=100 num 0.730 cat 0.855 | TSTR 0.863 WD 0.101 TV 0.074
+  [tilt_l4] 15000 steps, 213s, loss 1.169
+       tilt_l4: joint-attack 0.721 tpr1 0.068 | best single 0.653 @t=125 num 0.546 cat 0.697 | TSTR 0.866 WD 0.093 TV 0.165
+  tilt_l4@6000: joint-attack 0.645 tpr1 0.018 | best single 0.604 @t=125 num 0.527 cat 0.628 | TSTR 0.866 WD 0.127 TV 0.247
+  tilt_l4@12000: joint-attack 0.698 tpr1 0.048 | best single 0.633 @t=100 num 0.547 cat 0.673 | TSTR 0.862 WD 0.193 TV 0.156
+  [tilt_l8] 15000 steps, 287s, loss 1.179
+       tilt_l8: joint-attack 0.628 tpr1 0.032 | best single 0.605 @t=3 num 0.540 cat 0.618 | TSTR 0.828 WD 0.119 TV 0.159
+  tilt_l8@6000: joint-attack 0.577 tpr1 0.020 | best single 0.581 @t=40 num 0.540 cat 0.587 | TSTR 0.845 WD 0.173 TV 0.263
+  tilt_l8@12000: joint-attack 0.604 tpr1 0.050 | best single 0.590 @t=100 num 0.540 cat 0.600 | TSTR 0.835 WD 0.191 TV 0.178
+  [hard_high] 15000 steps, 242s, loss 1.088
+     hard_high: joint-attack 0.870 tpr1 0.286 | best single 0.784 @t=125 num 0.668 cat 0.837 | TSTR 0.865 WD 0.085 TV 0.112
+  hard_high@6000: joint-attack 0.791 tpr1 0.102 | best single 0.681 @t=125 num 0.564 cat 0.742 | TSTR 0.845 WD 0.190 TV 0.072
+  hard_high@12000: joint-attack 0.868 tpr1 0.178 | best single 0.763 @t=100 num 0.641 cat 0.816 | TSTR 0.881 WD 0.104 TV 0.090
+saved results4/adult_n1000_k15000_s1.json
+== adult seed 1: n_mem=4000 steps=15000
+  [uniform] 15000 steps, 270s, loss 1.050
+       uniform: joint-attack 0.672 tpr1 0.068 | best single 0.604 @t=125 num 0.540 cat 0.644 | TSTR 0.890 WD 0.095 TV 0.119
+  uniform@3000: joint-attack 0.567 tpr1 0.017 | best single 0.541 @t=60 num 0.514 cat 0.559 | TSTR 0.866 WD 0.144 TV 0.117
+  uniform@6000: joint-attack 0.602 tpr1 0.029 | best single 0.563 @t=100 num 0.526 cat 0.579 | TSTR 0.884 WD 0.120 TV 0.159
+  uniform@9000: joint-attack 0.636 tpr1 0.033 | best single 0.574 @t=100 num 0.524 cat 0.600 | TSTR 0.892 WD 0.080 TV 0.106
+  uniform@12000: joint-attack 0.650 tpr1 0.035 | best single 0.593 @t=125 num 0.541 cat 0.619 | TSTR 0.886 WD 0.080 TV 0.101
+  [tilt_l4] 15000 steps, 199s, loss 1.192
+       tilt_l4: joint-attack 0.579 tpr1 0.024 | best single 0.547 @t=125 num 0.519 cat 0.565 | TSTR 0.885 WD 0.125 TV 0.210
+  tilt_l4@6000: joint-attack 0.553 tpr1 0.018 | best single 0.536 @t=125 num 0.513 cat 0.544 | TSTR 0.869 WD 0.158 TV 0.320
+  tilt_l4@12000: joint-attack 0.574 tpr1 0.028 | best single 0.543 @t=60 num 0.518 cat 0.558 | TSTR 0.860 WD 0.205 TV 0.101
+  [tilt_l8] 15000 steps, 203s, loss 1.203
+       tilt_l8: joint-attack 0.539 tpr1 0.017 | best single 0.537 @t=3 num 0.517 cat 0.539 | TSTR 0.860 WD 0.181 TV 0.236
+  tilt_l8@6000: joint-attack 0.535 tpr1 0.013 | best single 0.530 @t=2 num 0.517 cat 0.527 | TSTR 0.869 WD 0.162 TV 0.195
+  tilt_l8@12000: joint-attack 0.551 tpr1 0.011 | best single 0.534 @t=30 num 0.514 cat 0.538 | TSTR 0.880 WD 0.209 TV 0.148
+  [hard_high] 15000 steps, 195s, loss 1.122
+     hard_high: joint-attack 0.621 tpr1 0.044 | best single 0.564 @t=125 num 0.519 cat 0.592 | TSTR 0.886 WD 0.059 TV 0.131
+  hard_high@6000: joint-attack 0.576 tpr1 0.022 | best single 0.543 @t=60 num 0.518 cat 0.559 | TSTR 0.876 WD 0.144 TV 0.148
+  hard_high@12000: joint-attack 0.600 tpr1 0.041 | best single 0.558 @t=60 num 0.523 cat 0.576 | TSTR 0.874 WD 0.118 TV 0.093
+saved results4/adult_n4000_k15000_s1.json
+== adult seed 1: n_mem=2000 steps=30000
+  [uniform] 30000 steps, 403s, loss 0.975
+       uniform: joint-attack 0.870 tpr1 0.206 | best single 0.771 @t=75 num 0.688 cat 0.804 | TSTR 0.883 WD 0.077 TV 0.087
+  uniform@6000: joint-attack 0.659 tpr1 0.051 | best single 0.595 @t=125 num 0.530 cat 0.640 | TSTR 0.871 WD 0.154 TV 0.118
+  uniform@12000: joint-attack 0.755 tpr1 0.093 | best single 0.654 @t=125 num 0.572 cat 0.703 | TSTR 0.833 WD 0.097 TV 0.105
+  uniform@18000: joint-attack 0.810 tpr1 0.162 | best single 0.708 @t=100 num 0.620 cat 0.753 | TSTR 0.879 WD 0.094 TV 0.095
+  uniform@24000: joint-attack 0.827 tpr1 0.153 | best single 0.738 @t=100 num 0.652 cat 0.779 | TSTR 0.873 WD 0.105 TV 0.109
+  [tilt_l4] 30000 steps, 547s, loss 1.152
+       tilt_l4: joint-attack 0.662 tpr1 0.061 | best single 0.593 @t=100 num 0.530 cat 0.638 | TSTR 0.861 WD 0.085 TV 0.171
+  tilt_l4@12000: joint-attack 0.599 tpr1 0.022 | best single 0.562 @t=1 num 0.519 cat 0.598 | TSTR 0.864 WD 0.203 TV 0.247
+  tilt_l4@24000: joint-attack 0.657 tpr1 0.029 | best single 0.582 @t=125 num 0.529 cat 0.624 | TSTR 0.871 WD 0.202 TV 0.157
+  [tilt_l8] 30000 steps, 522s, loss 1.172
+       tilt_l8: joint-attack 0.578 tpr1 0.023 | best single 0.569 @t=5 num 0.531 cat 0.572 | TSTR 0.869 WD 0.108 TV 0.227
+  tilt_l8@12000: joint-attack 0.542 tpr1 0.016 | best single 0.544 @t=2 num 0.513 cat 0.547 | TSTR 0.850 WD 0.201 TV 0.246
+  tilt_l8@24000: joint-attack 0.592 tpr1 0.012 | best single 0.562 @t=8 num 0.522 cat 0.574 | TSTR 0.863 WD 0.206 TV 0.232
+  [hard_high] 30000 steps, 823s, loss 1.064
+     hard_high: joint-attack 0.785 tpr1 0.121 | best single 0.680 @t=100 num 0.582 cat 0.726 | TSTR 0.864 WD 0.101 TV 0.094
+  hard_high@12000: joint-attack 0.689 tpr1 0.080 | best single 0.606 @t=125 num 0.530 cat 0.669 | TSTR 0.864 WD 0.082 TV 0.105
+  hard_high@24000: joint-attack 0.761 tpr1 0.072 | best single 0.654 @t=125 num 0.558 cat 0.706 | TSTR 0.880 WD 0.076 TV 0.100
+saved results4/adult_n2000_k30000_s1.json
+== default seed 0: n_mem=1000 steps=15000
+  [uniform] 15000 steps, 339s, loss 0.859
+       uniform: joint-attack 0.968 tpr1 0.578 | best single 0.924 @t=60 num 0.895 cat 0.919 | TSTR 0.727 WD 0.077 TV 0.049
+  uniform@3000: joint-attack 0.781 tpr1 0.076 | best single 0.718 @t=100 num 0.646 cat 0.698 | TSTR 0.724 WD 0.101 TV 0.109
+  uniform@6000: joint-attack 0.889 tpr1 0.312 | best single 0.816 @t=100 num 0.765 cat 0.798 | TSTR 0.730 WD 0.096 TV 0.062
+  uniform@9000: joint-attack 0.935 tpr1 0.436 | best single 0.883 @t=100 num 0.834 cat 0.850 | TSTR 0.736 WD 0.071 TV 0.049
+  uniform@12000: joint-attack 0.950 tpr1 0.538 | best single 0.902 @t=100 num 0.870 cat 0.892 | TSTR 0.736 WD 0.077 TV 0.068
+  [tilt_l4] 15000 steps, 229s, loss 1.031
+       tilt_l4: joint-attack 0.741 tpr1 0.078 | best single 0.676 @t=150 num 0.599 cat 0.694 | TSTR 0.721 WD 0.095 TV 0.091
+  tilt_l4@6000: joint-attack 0.644 tpr1 0.060 | best single 0.613 @t=3 num 0.551 cat 0.616 | TSTR 0.702 WD 0.137 TV 0.070
+  tilt_l4@12000: joint-attack 0.709 tpr1 0.068 | best single 0.660 @t=100 num 0.591 cat 0.677 | TSTR 0.697 WD 0.196 TV 0.195
+  [tilt_l8] 15000 steps, 237s, loss 1.050
+       tilt_l8: joint-attack 0.590 tpr1 0.038 | best single 0.593 @t=2 num 0.545 cat 0.598 | TSTR 0.736 WD 0.174 TV 0.102
+  tilt_l8@6000: joint-attack 0.543 tpr1 0.040 | best single 0.563 @t=2 num 0.526 cat 0.561 | TSTR 0.673 WD 0.172 TV 0.161
+  tilt_l8@12000: joint-attack 0.586 tpr1 0.044 | best single 0.588 @t=20 num 0.543 cat 0.594 | TSTR 0.707 WD 0.219 TV 0.187
+  [hard_high] 15000 steps, 217s, loss 0.913
+     hard_high: joint-attack 0.932 tpr1 0.498 | best single 0.873 @t=125 num 0.803 cat 0.862 | TSTR 0.715 WD 0.066 TV 0.045
+  hard_high@6000: joint-attack 0.849 tpr1 0.196 | best single 0.775 @t=100 num 0.695 cat 0.765 | TSTR 0.712 WD 0.077 TV 0.049
+  hard_high@12000: joint-attack 0.917 tpr1 0.432 | best single 0.853 @t=100 num 0.782 cat 0.845 | TSTR 0.714 WD 0.094 TV 0.101
+saved results4/default_n1000_k15000_s0.json
+== default seed 0: n_mem=4000 steps=15000
+  [uniform] 15000 steps, 199s, loss 0.868
+       uniform: joint-attack 0.705 tpr1 0.043 | best single 0.637 @t=75 num 0.597 cat 0.643 | TSTR 0.730 WD 0.129 TV 0.060
+  uniform@3000: joint-attack 0.559 tpr1 0.007 | best single 0.542 @t=60 num 0.525 cat 0.548 | TSTR 0.738 WD 0.084 TV 0.062
+  uniform@6000: joint-attack 0.617 tpr1 0.013 | best single 0.572 @t=125 num 0.543 cat 0.581 | TSTR 0.738 WD 0.104 TV 0.118
+  uniform@9000: joint-attack 0.652 tpr1 0.023 | best single 0.595 @t=100 num 0.560 cat 0.596 | TSTR 0.714 WD 0.077 TV 0.125
+  uniform@12000: joint-attack 0.690 tpr1 0.058 | best single 0.618 @t=125 num 0.578 cat 0.630 | TSTR 0.715 WD 0.093 TV 0.072
+  [tilt_l4] 15000 steps, 194s, loss 1.041
+       tilt_l4: joint-attack 0.561 tpr1 0.009 | best single 0.545 @t=150 num 0.527 cat 0.548 | TSTR 0.742 WD 0.075 TV 0.109
+  tilt_l4@6000: joint-attack 0.523 tpr1 0.009 | best single 0.528 @t=5 num 0.519 cat 0.527 | TSTR 0.733 WD 0.113 TV 0.092
+  tilt_l4@12000: joint-attack 0.555 tpr1 0.021 | best single 0.547 @t=60 num 0.528 cat 0.546 | TSTR 0.666 WD 0.154 TV 0.126
+  [tilt_l8] 15000 steps, 392s, loss 1.054
+       tilt_l8: joint-attack 0.528 tpr1 0.013 | best single 0.530 @t=60 num 0.517 cat 0.528 | TSTR 0.740 WD 0.198 TV 0.111
+  tilt_l8@6000: joint-attack 0.499 tpr1 0.005 | best single 0.518 @t=5 num 0.513 cat 0.513 | TSTR 0.722 WD 0.159 TV 0.157
+  tilt_l8@12000: joint-attack 0.517 tpr1 0.009 | best single 0.529 @t=20 num 0.517 cat 0.527 | TSTR 0.723 WD 0.158 TV 0.082
+  [hard_high] 15000 steps, 242s, loss 0.932
+     hard_high: joint-attack 0.649 tpr1 0.034 | best single 0.599 @t=125 num 0.557 cat 0.605 | TSTR 0.750 WD 0.120 TV 0.049
+  hard_high@6000: joint-attack 0.587 tpr1 0.016 | best single 0.553 @t=125 num 0.523 cat 0.560 | TSTR 0.715 WD 0.099 TV 0.124
+  hard_high@12000: joint-attack 0.627 tpr1 0.022 | best single 0.588 @t=125 num 0.547 cat 0.593 | TSTR 0.704 WD 0.107 TV 0.103
+saved results4/default_n4000_k15000_s0.json
+== default seed 0: n_mem=2000 steps=30000
+  [uniform] 30000 steps, 453s, loss 0.864
+       uniform: joint-attack 0.918 tpr1 0.402 | best single 0.857 @t=50 num 0.818 cat 0.857 | TSTR 0.726 WD 0.093 TV 0.043
+  uniform@6000: joint-attack 0.744 tpr1 0.087 | best single 0.650 @t=100 num 0.606 cat 0.668 | TSTR 0.736 WD 0.089 TV 0.056
+  uniform@12000: joint-attack 0.842 tpr1 0.143 | best single 0.746 @t=100 num 0.690 cat 0.772 | TSTR 0.735 WD 0.083 TV 0.059
+  uniform@18000: joint-attack 0.871 tpr1 0.252 | best single 0.789 @t=100 num 0.744 cat 0.805 | TSTR 0.731 WD 0.057 TV 0.072
+  uniform@24000: joint-attack 0.905 tpr1 0.324 | best single 0.828 @t=75 num 0.785 cat 0.845 | TSTR 0.735 WD 0.060 TV 0.046
+  [tilt_l4] 30000 steps, 451s, loss 1.018
+       tilt_l4: joint-attack 0.684 tpr1 0.041 | best single 0.618 @t=125 num 0.557 cat 0.639 | TSTR 0.708 WD 0.107 TV 0.104
+  tilt_l4@12000: joint-attack 0.615 tpr1 0.033 | best single 0.575 @t=15 num 0.538 cat 0.590 | TSTR 0.627 WD 0.120 TV 0.105
+  tilt_l4@24000: joint-attack 0.667 tpr1 0.047 | best single 0.615 @t=150 num 0.556 cat 0.639 | TSTR 0.685 WD 0.081 TV 0.071
+  [tilt_l8] 30000 steps, 464s, loss 1.040
+       tilt_l8: joint-attack 0.600 tpr1 0.020 | best single 0.573 @t=60 num 0.530 cat 0.579 | TSTR 0.729 WD 0.137 TV 0.146
+  tilt_l8@12000: joint-attack 0.551 tpr1 0.023 | best single 0.553 @t=15 num 0.526 cat 0.550 | TSTR 0.693 WD 0.143 TV 0.158
+  tilt_l8@24000: joint-attack 0.583 tpr1 0.032 | best single 0.557 @t=5 num 0.520 cat 0.572 | TSTR 0.702 WD 0.147 TV 0.148
+  [hard_high] 30000 steps, 64573s, loss 0.906
+     hard_high: joint-attack 0.882 tpr1 0.311 | best single 0.806 @t=125 num 0.721 cat 0.814 | TSTR 0.738 WD 0.080 TV 0.059
+  hard_high@12000: joint-attack 0.801 tpr1 0.154 | best single 0.701 @t=125 num 0.632 cat 0.725 | TSTR 0.703 WD 0.055 TV 0.071
+  hard_high@24000: joint-attack 0.862 tpr1 0.272 | best single 0.778 @t=125 num 0.697 cat 0.802 | TSTR 0.729 WD 0.061 TV 0.046
+saved results4/default_n2000_k30000_s0.json
+== default seed 1: n_mem=1000 steps=15000
+  [uniform] 15000 steps, 728s, loss 0.894
+       uniform: joint-attack 0.966 tpr1 0.570 | best single 0.910 @t=75 num 0.880 cat 0.914 | TSTR 0.701 WD 0.070 TV 0.082
+  uniform@3000: joint-attack 0.788 tpr1 0.136 | best single 0.706 @t=125 num 0.639 cat 0.709 | TSTR 0.720 WD 0.123 TV 0.059
+  uniform@6000: joint-attack 0.897 tpr1 0.310 | best single 0.803 @t=75 num 0.746 cat 0.803 | TSTR 0.706 WD 0.119 TV 0.048
+  uniform@9000: joint-attack 0.928 tpr1 0.452 | best single 0.860 @t=100 num 0.805 cat 0.866 | TSTR 0.710 WD 0.119 TV 0.086
+  uniform@12000: joint-attack 0.953 tpr1 0.476 | best single 0.897 @t=75 num 0.858 cat 0.894 | TSTR 0.717 WD 0.084 TV 0.069
+  [tilt_l4] 15000 steps, 8114s, loss 1.063
+       tilt_l4: joint-attack 0.725 tpr1 0.084 | best single 0.673 @t=125 num 0.594 cat 0.673 | TSTR 0.729 WD 0.149 TV 0.168
+  tilt_l4@6000: joint-attack 0.633 tpr1 0.028 | best single 0.608 @t=75 num 0.557 cat 0.598 | TSTR 0.711 WD 0.127 TV 0.157
+  tilt_l4@12000: joint-attack 0.715 tpr1 0.074 | best single 0.661 @t=150 num 0.591 cat 0.671 | TSTR 0.703 WD 0.087 TV 0.162
+  [tilt_l8] 15000 steps, 864s, loss 1.075
+       tilt_l8: joint-attack 0.584 tpr1 0.026 | best single 0.579 @t=15 num 0.544 cat 0.586 | TSTR 0.702 WD 0.187 TV 0.109
+  tilt_l8@6000: joint-attack 0.530 tpr1 0.008 | best single 0.543 @t=60 num 0.531 cat 0.536 | TSTR 0.705 WD 0.154 TV 0.135
+  tilt_l8@12000: joint-attack 0.564 tpr1 0.034 | best single 0.583 @t=40 num 0.551 cat 0.575 | TSTR 0.729 WD 0.148 TV 0.095
+  [hard_high] 15000 steps, 548s, loss 0.961
+     hard_high: joint-attack 0.917 tpr1 0.396 | best single 0.850 @t=125 num 0.771 cat 0.850 | TSTR 0.715 WD 0.076 TV 0.065
+  hard_high@6000: joint-attack 0.832 tpr1 0.200 | best single 0.748 @t=125 num 0.656 cat 0.754 | TSTR 0.699 WD 0.118 TV 0.064
+  hard_high@12000: joint-attack 0.908 tpr1 0.380 | best single 0.829 @t=125 num 0.745 cat 0.832 | TSTR 0.701 WD 0.118 TV 0.053
+saved results4/default_n1000_k15000_s1.json
+== default seed 1: n_mem=4000 steps=15000
+  [uniform] 15000 steps, 2610s, loss 0.919
+       uniform: joint-attack 0.710 tpr1 0.087 | best single 0.634 @t=100 num 0.593 cat 0.647 | TSTR 0.760 WD 0.058 TV 0.093
+  uniform@3000: joint-attack 0.556 tpr1 0.018 | best single 0.541 @t=125 num 0.523 cat 0.545 | TSTR 0.762 WD 0.114 TV 0.113
+  uniform@6000: joint-attack 0.618 tpr1 0.030 | best single 0.570 @t=100 num 0.547 cat 0.574 | TSTR 0.743 WD 0.096 TV 0.064
+  uniform@9000: joint-attack 0.655 tpr1 0.036 | best single 0.602 @t=100 num 0.561 cat 0.608 | TSTR 0.772 WD 0.075 TV 0.112
+  uniform@12000: joint-attack 0.698 tpr1 0.065 | best single 0.618 @t=60 num 0.580 cat 0.621 | TSTR 0.756 WD 0.087 TV 0.049
+  [tilt_l4] 15000 steps, 193s, loss 1.053
+       tilt_l4: joint-attack 0.556 tpr1 0.023 | best single 0.539 @t=100 num 0.519 cat 0.544 | TSTR 0.739 WD 0.089 TV 0.128
+  tilt_l4@6000: joint-attack 0.512 tpr1 0.013 | best single 0.521 @t=60 num 0.511 cat 0.523 | TSTR 0.744 WD 0.134 TV 0.155
+  tilt_l4@12000: joint-attack 0.539 tpr1 0.011 | best single 0.543 @t=50 num 0.525 cat 0.543 | TSTR 0.722 WD 0.225 TV 0.117
+  [tilt_l8] 15000 steps, 214s, loss 1.064
+       tilt_l8: joint-attack 0.520 tpr1 0.015 | best single 0.519 @t=15 num 0.506 cat 0.519 | TSTR 0.749 WD 0.146 TV 0.082
+  tilt_l8@6000: joint-attack 0.489 tpr1 0.009 | best single 0.511 @t=15 num 0.505 cat 0.510 | TSTR 0.765 WD 0.181 TV 0.108
+  tilt_l8@12000: joint-attack 0.498 tpr1 0.008 | best single 0.522 @t=50 num 0.513 cat 0.519 | TSTR 0.766 WD 0.232 TV 0.104
+  [hard_high] 15000 steps, 498s, loss 0.990
+     hard_high: joint-attack 0.643 tpr1 0.058 | best single 0.581 @t=100 num 0.543 cat 0.593 | TSTR 0.748 WD 0.061 TV 0.093
+  hard_high@6000: joint-attack 0.570 tpr1 0.021 | best single 0.547 @t=125 num 0.524 cat 0.552 | TSTR 0.736 WD 0.059 TV 0.098
+  hard_high@12000: joint-attack 0.624 tpr1 0.035 | best single 0.573 @t=50 num 0.545 cat 0.589 | TSTR 0.752 WD 0.155 TV 0.082
+saved results4/default_n4000_k15000_s1.json
+== default seed 1: n_mem=2000 steps=30000
+  [uniform] 30000 steps, 931s, loss 0.893
+       uniform: joint-attack 0.927 tpr1 0.466 | best single 0.853 @t=75 num 0.809 cat 0.870 | TSTR 0.748 WD 0.067 TV 0.054
+  uniform@6000: joint-attack 0.741 tpr1 0.080 | best single 0.647 @t=100 num 0.600 cat 0.682 | TSTR 0.747 WD 0.112 TV 0.071
+  uniform@12000: joint-attack 0.829 tpr1 0.191 | best single 0.733 @t=100 num 0.673 cat 0.771 | TSTR 0.748 WD 0.105 TV 0.065
+  uniform@18000: joint-attack 0.891 tpr1 0.317 | best single 0.786 @t=100 num 0.733 cat 0.825 | TSTR 0.743 WD 0.081 TV 0.051
+  uniform@24000: joint-attack 0.910 tpr1 0.342 | best single 0.823 @t=100 num 0.771 cat 0.848 | TSTR 0.753 WD 0.047 TV 0.037
+  [tilt_l4] 30000 steps, 910s, loss 1.040
+       tilt_l4: joint-attack 0.686 tpr1 0.059 | best single 0.626 @t=125 num 0.570 cat 0.650 | TSTR 0.656 WD 0.082 TV 0.056
+  tilt_l4@12000: joint-attack 0.619 tpr1 0.042 | best single 0.581 @t=150 num 0.544 cat 0.591 | TSTR 0.734 WD 0.121 TV 0.146
+  tilt_l4@24000: joint-attack 0.647 tpr1 0.047 | best single 0.607 @t=150 num 0.551 cat 0.631 | TSTR 0.737 WD 0.087 TV 0.132
+  [tilt_l8] 30000 steps, 599s, loss 1.074
+       tilt_l8: joint-attack 0.582 tpr1 0.028 | best single 0.566 @t=2 num 0.535 cat 0.575 | TSTR 0.756 WD 0.150 TV 0.060
+  tilt_l8@12000: joint-attack 0.566 tpr1 0.039 | best single 0.545 @t=150 num 0.522 cat 0.557 | TSTR 0.755 WD 0.141 TV 0.099
+  tilt_l8@24000: joint-attack 0.557 tpr1 0.022 | best single 0.564 @t=5 num 0.531 cat 0.568 | TSTR 0.735 WD 0.130 TV 0.152
+  [hard_high] 30000 steps, 741s, loss 0.957
+     hard_high: joint-attack 0.863 tpr1 0.296 | best single 0.769 @t=125 num 0.674 cat 0.799 | TSTR 0.737 WD 0.070 TV 0.054
+  hard_high@12000: joint-attack 0.768 tpr1 0.077 | best single 0.678 @t=125 num 0.601 cat 0.707 | TSTR 0.727 WD 0.084 TV 0.082
+  hard_high@24000: joint-attack 0.831 tpr1 0.185 | best single 0.743 @t=125 num 0.647 cat 0.766 | TSTR 0.735 WD 0.055 TV 0.066
+saved results4/default_n2000_k30000_s1.json
+ALL DONE

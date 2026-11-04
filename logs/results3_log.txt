@@ -1,0 +1,85 @@
+== adult seed 0: online-adaptive + per-component
+  [online_l4] 15000 steps, 220s; final g at t=1,50,100,200,400,800: [0.426, 0.753, 0.885, 0.727, 0.143, 0.001]
+  online_l4@9000: joint-attack 0.614 tpr1 0.032 | best single 0.569 @t=150 num 0.514 cat 0.600 | TSTR 0.885 WD 0.319 TV 0.214
+  online_l4@15000: joint-attack 0.627 tpr1 0.042 | best single 0.587 @t=125 num 0.530 cat 0.619 | TSTR 0.885 WD 0.215 TV 0.128
+  [online_l8] 15000 steps, 250s; final g at t=1,50,100,200,400,800: [0.592, 0.743, 0.795, 0.77, 0.186, 0.002]
+  online_l8@9000: joint-attack 0.564 tpr1 0.019 | best single 0.561 @t=60 num 0.518 cat 0.564 | TSTR 0.887 WD 0.337 TV 0.200
+  online_l8@15000: joint-attack 0.556 tpr1 0.017 | best single 0.564 @t=125 num 0.528 cat 0.567 | TSTR 0.882 WD 0.316 TV 0.196
+  [comp_l4] 15000 steps, 197s
+  comp_l4@9000: joint-attack 0.616 tpr1 0.025 | best single 0.581 @t=150 num 0.528 cat 0.589 | TSTR 0.887 WD 0.218 TV 0.193
+  comp_l4@15000: joint-attack 0.633 tpr1 0.019 | best single 0.594 @t=150 num 0.533 cat 0.614 | TSTR 0.881 WD 0.136 TV 0.143
+  [comp_l8] 15000 steps, 198s
+  comp_l8@9000: joint-attack 0.554 tpr1 0.016 | best single 0.562 @t=50 num 0.533 cat 0.544 | TSTR 0.882 WD 0.222 TV 0.141
+  comp_l8@15000: joint-attack 0.553 tpr1 0.017 | best single 0.556 @t=150 num 0.521 cat 0.560 | TSTR 0.884 WD 0.158 TV 0.199
+saved results3/adult_s0.json
+== adult seed 1: online-adaptive + per-component
+  [online_l4] 15000 steps, 217s; final g at t=1,50,100,200,400,800: [0.47, 0.778, 0.867, 0.654, 0.127, 0.01]
+  online_l4@9000: joint-attack 0.627 tpr1 0.030 | best single 0.576 @t=75 num 0.531 cat 0.598 | TSTR 0.848 WD 0.151 TV 0.194
+  online_l4@15000: joint-attack 0.652 tpr1 0.079 | best single 0.587 @t=150 num 0.526 cat 0.632 | TSTR 0.871 WD 0.145 TV 0.109
+  [online_l8] 15000 steps, 331s; final g at t=1,50,100,200,400,800: [0.563, 0.774, 0.784, 0.67, 0.148, 0.007]
+  online_l8@9000: joint-attack 0.569 tpr1 0.020 | best single 0.559 @t=20 num 0.524 cat 0.557 | TSTR 0.811 WD 0.265 TV 0.475
+  online_l8@15000: joint-attack 0.591 tpr1 0.033 | best single 0.559 @t=8 num 0.519 cat 0.575 | TSTR 0.867 WD 0.148 TV 0.128
+  [comp_l4] 15000 steps, 226s
+  comp_l4@9000: joint-attack 0.623 tpr1 0.018 | best single 0.582 @t=125 num 0.533 cat 0.596 | TSTR 0.847 WD 0.145 TV 0.155
+  comp_l4@15000: joint-attack 0.643 tpr1 0.041 | best single 0.593 @t=75 num 0.532 cat 0.614 | TSTR 0.867 WD 0.108 TV 0.145
+  [comp_l8] 15000 steps, 333s
+  comp_l8@9000: joint-attack 0.571 tpr1 0.018 | best single 0.554 @t=5 num 0.524 cat 0.549 | TSTR 0.841 WD 0.141 TV 0.247
+  comp_l8@15000: joint-attack 0.574 tpr1 0.019 | best single 0.568 @t=75 num 0.529 cat 0.562 | TSTR 0.855 WD 0.092 TV 0.240
+saved results3/adult_s1.json
+== adult seed 2: online-adaptive + per-component
+  [online_l4] 15000 steps, 224s; final g at t=1,50,100,200,400,800: [0.505, 0.789, 0.856, 0.696, 0.262, 0.189]
+  online_l4@9000: joint-attack 0.627 tpr1 0.037 | best single 0.568 @t=60 num 0.517 cat 0.611 | TSTR 0.859 WD 0.185 TV 0.180
+  online_l4@15000: joint-attack 0.653 tpr1 0.045 | best single 0.591 @t=150 num 0.524 cat 0.631 | TSTR 0.885 WD 0.166 TV 0.200
+  [online_l8] 15000 steps, 275s; final g at t=1,50,100,200,400,800: [0.555, 0.773, 0.827, 0.799, 0.372, 0.273]
+  online_l8@9000: joint-attack 0.597 tpr1 0.024 | best single 0.555 @t=8 num 0.515 cat 0.584 | TSTR 0.854 WD 0.314 TV 0.206
+  online_l8@15000: joint-attack 0.616 tpr1 0.023 | best single 0.563 @t=60 num 0.511 cat 0.594 | TSTR 0.885 WD 0.196 TV 0.220
+  [comp_l4] 15000 steps, 267s
+  comp_l4@9000: joint-attack 0.606 tpr1 0.030 | best single 0.570 @t=2 num 0.527 cat 0.595 | TSTR 0.877 WD 0.117 TV 0.289
+  comp_l4@15000: joint-attack 0.627 tpr1 0.031 | best single 0.592 @t=100 num 0.527 cat 0.611 | TSTR 0.852 WD 0.083 TV 0.100
+  [comp_l8] 15000 steps, 421s
+  comp_l8@9000: joint-attack 0.562 tpr1 0.026 | best single 0.555 @t=2 num 0.530 cat 0.549 | TSTR 0.856 WD 0.138 TV 0.219
+  comp_l8@15000: joint-attack 0.548 tpr1 0.012 | best single 0.558 @t=50 num 0.520 cat 0.557 | TSTR 0.872 WD 0.104 TV 0.168
+saved results3/adult_s2.json
+== default seed 0: online-adaptive + per-component
+  [online_l4] 15000 steps, 232s; final g at t=1,50,100,200,400,800: [0.193, 0.597, 0.832, 0.837, 0.111, 0.0]
+  online_l4@9000: joint-attack 0.644 tpr1 0.027 | best single 0.581 @t=150 num 0.536 cat 0.614 | TSTR 0.673 WD 0.077 TV 0.113
+  online_l4@15000: joint-attack 0.662 tpr1 0.038 | best single 0.594 @t=100 num 0.540 cat 0.624 | TSTR 0.715 WD 0.071 TV 0.106
+  [online_l8] 15000 steps, 295s; final g at t=1,50,100,200,400,800: [0.442, 0.724, 0.785, 0.856, 0.139, 0.0]
+  online_l8@9000: joint-attack 0.581 tpr1 0.029 | best single 0.559 @t=40 num 0.524 cat 0.569 | TSTR 0.727 WD 0.133 TV 0.147
+  online_l8@15000: joint-attack 0.578 tpr1 0.028 | best single 0.556 @t=100 num 0.519 cat 0.574 | TSTR 0.719 WD 0.143 TV 0.098
+  [comp_l4] 15000 steps, 220s
+  comp_l4@9000: joint-attack 0.605 tpr1 0.015 | best single 0.574 @t=2 num 0.545 cat 0.577 | TSTR 0.681 WD 0.081 TV 0.091
+  comp_l4@15000: joint-attack 0.653 tpr1 0.035 | best single 0.605 @t=100 num 0.563 cat 0.606 | TSTR 0.707 WD 0.091 TV 0.085
+  [comp_l8] 15000 steps, 245s
+  comp_l8@9000: joint-attack 0.549 tpr1 0.011 | best single 0.546 @t=2 num 0.528 cat 0.540 | TSTR 0.676 WD 0.115 TV 0.091
+  comp_l8@15000: joint-attack 0.576 tpr1 0.019 | best single 0.559 @t=100 num 0.535 cat 0.550 | TSTR 0.733 WD 0.164 TV 0.119
+saved results3/default_s0.json
+== default seed 1: online-adaptive + per-component
+  [online_l4] 15000 steps, 255s; final g at t=1,50,100,200,400,800: [0.247, 0.623, 0.898, 0.858, 0.124, 0.0]
+  online_l4@9000: joint-attack 0.640 tpr1 0.042 | best single 0.582 @t=125 num 0.538 cat 0.609 | TSTR 0.721 WD 0.137 TV 0.092
+  online_l4@15000: joint-attack 0.663 tpr1 0.027 | best single 0.601 @t=100 num 0.547 cat 0.628 | TSTR 0.714 WD 0.099 TV 0.052
+  [online_l8] 15000 steps, 253s; final g at t=1,50,100,200,400,800: [0.378, 0.561, 0.808, 0.837, 0.132, 0.0]
+  online_l8@9000: joint-attack 0.586 tpr1 0.029 | best single 0.560 @t=125 num 0.526 cat 0.571 | TSTR 0.723 WD 0.154 TV 0.128
+  online_l8@15000: joint-attack 0.579 tpr1 0.016 | best single 0.567 @t=100 num 0.531 cat 0.573 | TSTR 0.731 WD 0.105 TV 0.134
+  [comp_l4] 15000 steps, 229s
+  comp_l4@9000: joint-attack 0.582 tpr1 0.024 | best single 0.575 @t=75 num 0.546 cat 0.572 | TSTR 0.693 WD 0.101 TV 0.180
+  comp_l4@15000: joint-attack 0.626 tpr1 0.022 | best single 0.598 @t=125 num 0.564 cat 0.596 | TSTR 0.693 WD 0.115 TV 0.115
+  [comp_l8] 15000 steps, 232s
+  comp_l8@9000: joint-attack 0.505 tpr1 0.020 | best single 0.543 @t=2 num 0.525 cat 0.533 | TSTR 0.711 WD 0.117 TV 0.158
+  comp_l8@15000: joint-attack 0.551 tpr1 0.010 | best single 0.552 @t=5 num 0.529 cat 0.557 | TSTR 0.693 WD 0.138 TV 0.095
+saved results3/default_s1.json
+== default seed 2: online-adaptive + per-component
+  [online_l4] 15000 steps, 247s; final g at t=1,50,100,200,400,800: [0.378, 0.67, 0.802, 0.924, 0.2, 0.015]
+  online_l4@9000: joint-attack 0.619 tpr1 0.010 | best single 0.582 @t=50 num 0.555 cat 0.589 | TSTR 0.718 WD 0.114 TV 0.171
+  online_l4@15000: joint-attack 0.619 tpr1 0.025 | best single 0.591 @t=125 num 0.552 cat 0.601 | TSTR 0.716 WD 0.068 TV 0.085
+  [online_l8] 15000 steps, 245s; final g at t=1,50,100,200,400,800: [0.511, 0.717, 0.737, 0.891, 0.259, 0.024]
+  online_l8@9000: joint-attack 0.567 tpr1 0.010 | best single 0.556 @t=50 num 0.537 cat 0.552 | TSTR 0.729 WD 0.163 TV 0.173
+  online_l8@15000: joint-attack 0.551 tpr1 0.010 | best single 0.560 @t=50 num 0.539 cat 0.558 | TSTR 0.645 WD 0.130 TV 0.116
+  [comp_l4] 15000 steps, 225s
+  comp_l4@9000: joint-attack 0.598 tpr1 0.019 | best single 0.598 @t=40 num 0.571 cat 0.579 | TSTR 0.757 WD 0.090 TV 0.164
+  comp_l4@15000: joint-attack 0.630 tpr1 0.032 | best single 0.618 @t=75 num 0.586 cat 0.596 | TSTR 0.744 WD 0.092 TV 0.067
+  [comp_l8] 15000 steps, 226s
+  comp_l8@9000: joint-attack 0.536 tpr1 0.017 | best single 0.562 @t=40 num 0.549 cat 0.543 | TSTR 0.734 WD 0.118 TV 0.093
+  comp_l8@15000: joint-attack 0.557 tpr1 0.016 | best single 0.575 @t=3 num 0.558 cat 0.553 | TSTR 0.738 WD 0.119 TV 0.112
+saved results3/default_s2.json
+ALL DONE
