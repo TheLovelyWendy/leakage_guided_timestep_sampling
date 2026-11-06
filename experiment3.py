@@ -12,7 +12,7 @@ from experiment import *  # noqa
 os.makedirs("results3", exist_ok=True); OUT3 = f"results3/{DATASET}_s{SEED}.json"
 base = json.load(open(f"results/{DATASET}_s{SEED}.json")); c = base["uniform"]["curve"]
 def interp_g(key):
-    g = np.clip(np.array(c[key]) - 0.5, 0, None); g = np.interp(np.arange(1, T + 1), np.array(TS), g); return g / (g.max() + 1e-8)
+    g = np.clip(np.array(c[key]) - 0.5, 0, None); g = np.interp(np.arange(T), np.array(TS), g); return g / (g.max() + 1e-8)
 R3 = {"dataset": DATASET, "seed": SEED, "runs": {}}
 CK = (9000, 15000)
 
@@ -30,7 +30,7 @@ def estimate_g(model, reps=2):
         lm = np.mean([sum(x.mean().item() for x in losses(model, Xn_m[am], Xc_m[am], tt)) for _ in range(reps)])
         la = np.mean([sum(x.mean().item() for x in losses(model, Xn_a, Xc_a, tt)) for _ in range(reps)])
         g.append(max(0.0, (la - lm) / (la + 1e-8)))
-    model.train(); g = np.interp(np.arange(1, T + 1), BINS, np.array(g)); return g / (g.max() + 1e-8)
+    model.train(); g = np.interp(np.arange(T), BINS, np.array(g)); return g / (g.max() + 1e-8)
 
 def train_online(lam, K=500, ema=0.7, steps=STEPS, bs=256, tag=""):
     torch.manual_seed(SEED); model = MLP().to(dev); opt = torch.optim.Adam(model.parameters(), 1e-3)

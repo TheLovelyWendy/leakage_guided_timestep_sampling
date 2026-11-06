@@ -14,7 +14,7 @@ def get(r, m): return r["uniform"] if m == "uniform" else r["methods"][m]
 def ms(v): v = np.array(v); return f"{v.mean():.3f} ± {v.std():.3f}"
 md = ["# Results summary\n"]
 for ds, rs in runs.items():
-    TS = rs[0]["uniform"]["curve"]["t"]; snr = np.array(rs[0]["log_snr"])[np.array(TS) - 1]
+    TS = rs[0]["uniform"]["curve"]["t"]; snr = np.array(rs[0]["log_snr"])[np.array(TS)]
     n = len(rs); md.append(f"\n## {ds} ({n} seeds, {rs[0]['n_mem']} members, {rs[0]['steps']} steps)\n")
     # Fig 1: decomposed leakage curves (uniform)
     fig, ax = plt.subplots(1, 2, figsize=(11, 4))

@@ -2,7 +2,7 @@
 
 Code, raw results and figures for our ECE 285 course project (UC San Diego).
 
-Tabular diffusion models can memorize training rows. A membership inference attacker can exploit this at some noise levels (timesteps) more than at others. We measure how much a TabDDPM-style model leaks at each timestep, separately for numerical and categorical columns. We then train with a sampling distribution over timesteps that favors the timesteps that leak less, and we compare this against same-budget controls and early stopping.
+Tabular diffusion models can memorize training rows. A membership inference attacker can exploit this at some noise levels (timesteps) more than at others. We measure how much a TabDDPM-style model leaks at each timestep, separately for numerical and categorical columns. We then train with a sampling distribution over timesteps that favors the timesteps that leak less, and we compare this against controls and early stopping.
 
 The full write-up is in `docs/report.pdf`. The earlier proposal is in `docs/proposal.pdf`.
 
@@ -21,9 +21,10 @@ The full write-up is in `docs/report.pdf`. The earlier proposal is in `docs/prop
 | `experiment2.py` | Exponential tilt sweep (lambda = 1, 2, 4, 8) with checkpoints. Needs `results/` first. |
 | `experiment3.py` | Online adaptive tilt and per-component weighting. Needs `results/` first. |
 | `experiment4.py` | Robustness to training set size and training length. |
-| `analyze.py` to `analyze4.py` | Aggregate the JSON results into figures and markdown tables. |
+| `experiment5.py` | Validation with g(t) from a separate model on disjoint rows, plus a distance attack on generated rows. Uses the corrected timestep index. |
+| `analyze.py` to `analyze5.py` | Aggregate the JSON results into figures and markdown tables. |
 | `run_all.sh` to `run_all4.sh` | Run the full grids. `run_all3.sh` and `run_all4.sh` wait for the earlier grid to finish. |
-| `results/` to `results4/` | Raw JSON output of each run, one file per dataset and seed. |
+| `results/` to `results5/` | Raw JSON output of each run, one file per dataset and seed. |
 | `figures/` | All generated figures. |
 | `summaries/` | The markdown tables written by the analysis scripts. |
 | `logs/` | Console logs of the full runs. |
@@ -50,6 +51,10 @@ python analyze.py
 python analyze2.py
 python analyze3.py
 python analyze4.py
+
+# validation, one run per dataset and seed
+python experiment5.py adult 0 2000 15000
+python analyze5.py
 ```
 
 Run every command from the repository root. A single run can be started with `python experiment.py adult 0 2000 15000`, where the arguments are dataset (`adult` or `default`), seed, number of member rows and training steps.
@@ -60,4 +65,8 @@ Run every command from the repository root. A single run can be started with `py
 - The model is a small MLP and the datasets are small, so the results describe a heavily overfitted regime.
 - TSTR alone hides some damage to the marginal distributions. Please look at the WD and TV columns as well.
 - The online variant measures g(t) as the relative gap in mean joint loss on an audit split. The offline version uses the AUC of the single-step attack. The two are different quantities.
-- The categorical loss is a cross entropy on the clean category. This is a simplification of the TabDDPM multinomial loss.
+- The categorical loss is a cross entropy on the clean category. This is a simplification of the TabDDPM multinomial loss. The categorical sampler is also simplified, since it ignores the current noisy category.
+- The code now uses the corrected timestep index. The stored `results2/` to `results4/` were produced before this fix, with g(t) shifted by one step (at most 0.15% of the sampling distribution in total variation), and were not rerun. `analyze2.py` and `analyze3.py` plot them on the old axis.
+- In `results/` to `results4/`, g(t) comes from the rows used for evaluation. `results5/` takes it from separate rows and found no visible selection bias. The quantile transform is still fitted on the evaluation members.
+- The distance attack is weak on every model, so it cannot separate the tilt from early stopping. On this evidence the tilt does not clearly beat early stopping at matched utility.
+- TPR at 1% FPR rests on about 10 test rows and is noisy.

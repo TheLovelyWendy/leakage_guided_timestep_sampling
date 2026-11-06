@@ -1,0 +1,115 @@
+== adult seed 0
+  [dev] 15000 steps, 465s, loss 1.106
+  [uniform] 15000 steps, 329s, loss 1.034
+       uniform: joint-attack 0.806 tpr1 0.119 | best single 0.698 @t=125 num 0.607 cat 0.734 | TSTR 0.889 WD 0.092 TV 0.070
+    uniform dcr: {'closer_to_member': 0.6320000290870667, 'median_dcr_member': 1.070212721824646, 'median_dcr_non': 1.166885495185852, 'attack_auc': 0.5597635000000001}
+  uniform@3000: joint-attack 0.635 tpr1 0.023 | best single 0.579 @t=100 num 0.521 cat 0.600 | TSTR 0.881 WD 0.097 TV 0.120
+    uniform@3000 dcr: {'closer_to_member': 0.5725000500679016, 'median_dcr_member': 1.3115957975387573, 'median_dcr_non': 1.3969637155532837, 'attack_auc': 0.523354875}
+  uniform@9000: joint-attack 0.726 tpr1 0.064 | best single 0.645 @t=125 num 0.564 cat 0.672 | TSTR 0.887 WD 0.084 TV 0.064
+    uniform@9000 dcr: {'closer_to_member': 0.5860000252723694, 'median_dcr_member': 1.1558424234390259, 'median_dcr_non': 1.2496566772460938, 'attack_auc': 0.54133975}
+  [tilt_l4] 15000 steps, 308s, loss 1.200
+       tilt_l4: joint-attack 0.648 tpr1 0.055 | best single 0.584 @t=150 num 0.524 cat 0.618 | TSTR 0.870 WD 0.114 TV 0.123
+    tilt_l4 dcr: {'closer_to_member': 0.5820000171661377, 'median_dcr_member': 1.363698124885559, 'median_dcr_non': 1.4273054599761963, 'attack_auc': 0.524890375}
+  [tilt_l8] 15000 steps, 593s, loss 1.199
+       tilt_l8: joint-attack 0.576 tpr1 0.031 | best single 0.569 @t=50 num 0.528 cat 0.568 | TSTR 0.847 WD 0.130 TV 0.142
+    tilt_l8 dcr: {'closer_to_member': 0.5545000433921814, 'median_dcr_member': 1.2546331882476807, 'median_dcr_non': 1.273600697517395, 'attack_auc': 0.50815625}
+  [tilt_l8_same] 15000 steps, 499s, loss 1.199
+  tilt_l8_same: joint-attack 0.571 tpr1 0.022 | best single 0.565 @t=50 num 0.525 cat 0.565 | TSTR 0.845 WD 0.148 TV 0.134
+    tilt_l8_same dcr: {'closer_to_member': 0.5550000071525574, 'median_dcr_member': 1.2139484882354736, 'median_dcr_non': 1.2528942823410034, 'attack_auc': 0.51070275}
+saved results5/adult_s0.json
+== adult seed 1
+  [dev] 15000 steps, 570s, loss 0.989
+  [uniform] 15000 steps, 448s, loss 1.027
+       uniform: joint-attack 0.783 tpr1 0.119 | best single 0.686 @t=100 num 0.601 cat 0.733 | TSTR 0.873 WD 0.123 TV 0.166
+    uniform dcr: {'closer_to_member': 0.6215000152587891, 'median_dcr_member': 1.047224760055542, 'median_dcr_non': 1.1280847787857056, 'attack_auc': 0.54785075}
+  uniform@3000: joint-attack 0.632 tpr1 0.027 | best single 0.578 @t=100 num 0.526 cat 0.600 | TSTR 0.860 WD 0.120 TV 0.147
+    uniform@3000 dcr: {'closer_to_member': 0.5485000014305115, 'median_dcr_member': 1.3147432804107666, 'median_dcr_non': 1.3455387353897095, 'attack_auc': 0.5144194999999999}
+  uniform@9000: joint-attack 0.712 tpr1 0.079 | best single 0.628 @t=125 num 0.555 cat 0.675 | TSTR 0.884 WD 0.094 TV 0.138
+    uniform@9000 dcr: {'closer_to_member': 0.5730000138282776, 'median_dcr_member': 1.1347017288208008, 'median_dcr_non': 1.1511480808258057, 'attack_auc': 0.527533875}
+  [tilt_l4] 15000 steps, 334s, loss 1.182
+       tilt_l4: joint-attack 0.634 tpr1 0.036 | best single 0.581 @t=125 num 0.527 cat 0.600 | TSTR 0.873 WD 0.130 TV 0.147
+    tilt_l4 dcr: {'closer_to_member': 0.534000039100647, 'median_dcr_member': 1.2682114839553833, 'median_dcr_non': 1.2864779233932495, 'attack_auc': 0.5186035}
+  [tilt_l8] 15000 steps, 463s, loss 1.194
+       tilt_l8: joint-attack 0.564 tpr1 0.017 | best single 0.558 @t=5 num 0.522 cat 0.556 | TSTR 0.856 WD 0.211 TV 0.157
+    tilt_l8 dcr: {'closer_to_member': 0.5315000414848328, 'median_dcr_member': 1.2648471593856812, 'median_dcr_non': 1.295042634010315, 'attack_auc': 0.51191525}
+  [tilt_l8_same] 15000 steps, 317s, loss 1.193
+  tilt_l8_same: joint-attack 0.561 tpr1 0.020 | best single 0.557 @t=5 num 0.525 cat 0.552 | TSTR 0.844 WD 0.189 TV 0.190
+    tilt_l8_same dcr: {'closer_to_member': 0.499500036239624, 'median_dcr_member': 1.2645093202590942, 'median_dcr_non': 1.2595642805099487, 'attack_auc': 0.5072863750000001}
+saved results5/adult_s1.json
+== adult seed 2
+  [dev] 15000 steps, 285s, loss 1.051
+  [uniform] 15000 steps, 321s, loss 1.085
+       uniform: joint-attack 0.789 tpr1 0.139 | best single 0.696 @t=75 num 0.616 cat 0.742 | TSTR 0.884 WD 0.084 TV 0.058
+    uniform dcr: {'closer_to_member': 0.6395000219345093, 'median_dcr_member': 1.0717763900756836, 'median_dcr_non': 1.1854004859924316, 'attack_auc': 0.5594939999999999}
+  uniform@3000: joint-attack 0.632 tpr1 0.028 | best single 0.575 @t=75 num 0.523 cat 0.597 | TSTR 0.877 WD 0.214 TV 0.120
+    uniform@3000 dcr: {'closer_to_member': 0.5640000104904175, 'median_dcr_member': 1.285168170928955, 'median_dcr_non': 1.3317047357559204, 'attack_auc': 0.51215}
+  uniform@9000: joint-attack 0.706 tpr1 0.079 | best single 0.629 @t=125 num 0.548 cat 0.681 | TSTR 0.891 WD 0.122 TV 0.084
+    uniform@9000 dcr: {'closer_to_member': 0.6050000190734863, 'median_dcr_member': 1.164753794670105, 'median_dcr_non': 1.2604951858520508, 'attack_auc': 0.539571625}
+  [tilt_l4] 15000 steps, 277s, loss 1.212
+       tilt_l4: joint-attack 0.630 tpr1 0.047 | best single 0.580 @t=75 num 0.530 cat 0.611 | TSTR 0.870 WD 0.160 TV 0.136
+    tilt_l4 dcr: {'closer_to_member': 0.5750000476837158, 'median_dcr_member': 1.3123605251312256, 'median_dcr_non': 1.3906593322753906, 'attack_auc': 0.5173964999999999}
+  [tilt_l8] 15000 steps, 422s, loss 1.206
+       tilt_l8: joint-attack 0.565 tpr1 0.031 | best single 0.557 @t=2 num 0.523 cat 0.564 | TSTR 0.852 WD 0.195 TV 0.150
+    tilt_l8 dcr: {'closer_to_member': 0.5394999980926514, 'median_dcr_member': 1.2746471166610718, 'median_dcr_non': 1.2949351072311401, 'attack_auc': 0.5130703750000001}
+  [tilt_l8_same] 15000 steps, 346s, loss 1.207
+  tilt_l8_same: joint-attack 0.569 tpr1 0.037 | best single 0.564 @t=60 num 0.526 cat 0.566 | TSTR 0.873 WD 0.151 TV 0.158
+    tilt_l8_same dcr: {'closer_to_member': 0.5585000514984131, 'median_dcr_member': 1.2791447639465332, 'median_dcr_non': 1.315498948097229, 'attack_auc': 0.513450375}
+saved results5/adult_s2.json
+== default seed 0
+  [dev] 15000 steps, 398s, loss 0.918
+  [uniform] 15000 steps, 550s, loss 0.835
+       uniform: joint-attack 0.861 tpr1 0.250 | best single 0.772 @t=100 num 0.712 cat 0.780 | TSTR 0.723 WD 0.097 TV 0.054
+    uniform dcr: {'closer_to_member': 0.6730000376701355, 'median_dcr_member': 1.6621013879776, 'median_dcr_non': 1.9466689825057983, 'attack_auc': 0.562586875}
+  uniform@3000: joint-attack 0.638 tpr1 0.017 | best single 0.587 @t=50 num 0.550 cat 0.607 | TSTR 0.733 WD 0.106 TV 0.074
+    uniform@3000 dcr: {'closer_to_member': 0.5915000438690186, 'median_dcr_member': 2.1000516414642334, 'median_dcr_non': 2.199908971786499, 'attack_auc': 0.515712125}
+  uniform@9000: joint-attack 0.802 tpr1 0.127 | best single 0.697 @t=100 num 0.647 cat 0.727 | TSTR 0.716 WD 0.099 TV 0.059
+    uniform@9000 dcr: {'closer_to_member': 0.6410000324249268, 'median_dcr_member': 1.775591492652893, 'median_dcr_non': 1.97675359249115, 'attack_auc': 0.53358525}
+  [tilt_l4] 15000 steps, 481s, loss 1.016
+       tilt_l4: joint-attack 0.629 tpr1 0.032 | best single 0.584 @t=150 num 0.532 cat 0.606 | TSTR 0.743 WD 0.071 TV 0.129
+    tilt_l4 dcr: {'closer_to_member': 0.5730000138282776, 'median_dcr_member': 2.157404899597168, 'median_dcr_non': 2.23529314994812, 'attack_auc': 0.512290125}
+  [tilt_l8] 15000 steps, 488s, loss 1.045
+       tilt_l8: joint-attack 0.559 tpr1 0.011 | best single 0.545 @t=20 num 0.519 cat 0.550 | TSTR 0.725 WD 0.122 TV 0.122
+    tilt_l8 dcr: {'closer_to_member': 0.5315000414848328, 'median_dcr_member': 1.8089712858200073, 'median_dcr_non': 1.81019127368927, 'attack_auc': 0.5050795}
+  [tilt_l8_same] 15000 steps, 504s, loss 1.038
+  tilt_l8_same: joint-attack 0.563 tpr1 0.015 | best single 0.556 @t=2 num 0.525 cat 0.560 | TSTR 0.734 WD 0.111 TV 0.079
+    tilt_l8_same dcr: {'closer_to_member': 0.5260000228881836, 'median_dcr_member': 1.794528603553772, 'median_dcr_non': 1.8115484714508057, 'attack_auc': 0.50561275}
+saved results5/default_s0.json
+== default seed 1
+  [dev] 15000 steps, 361s, loss 0.823
+  [uniform] 15000 steps, 266s, loss 0.911
+       uniform: joint-attack 0.863 tpr1 0.219 | best single 0.764 @t=75 num 0.710 cat 0.798 | TSTR 0.724 WD 0.073 TV 0.087
+    uniform dcr: {'closer_to_member': 0.6440000534057617, 'median_dcr_member': 1.5480151176452637, 'median_dcr_non': 1.7853646278381348, 'attack_auc': 0.5577116249999999}
+  uniform@3000: joint-attack 0.650 tpr1 0.043 | best single 0.588 @t=125 num 0.547 cat 0.601 | TSTR 0.754 WD 0.104 TV 0.081
+    uniform@3000 dcr: {'closer_to_member': 0.5645000338554382, 'median_dcr_member': 2.1622302532196045, 'median_dcr_non': 2.248661994934082, 'attack_auc': 0.511874875}
+  uniform@9000: joint-attack 0.786 tpr1 0.118 | best single 0.696 @t=125 num 0.640 cat 0.731 | TSTR 0.739 WD 0.090 TV 0.080
+    uniform@9000 dcr: {'closer_to_member': 0.6175000071525574, 'median_dcr_member': 1.677339792251587, 'median_dcr_non': 1.8542481660842896, 'attack_auc': 0.5312751250000001}
+  [tilt_l4] 15000 steps, 441s, loss 1.065
+       tilt_l4: joint-attack 0.620 tpr1 0.031 | best single 0.590 @t=60 num 0.548 cat 0.599 | TSTR 0.733 WD 0.108 TV 0.123
+    tilt_l4 dcr: {'closer_to_member': 0.5640000104904175, 'median_dcr_member': 2.018004894256592, 'median_dcr_non': 2.1477413177490234, 'attack_auc': 0.51510125}
+  [tilt_l8] 15000 steps, 528s, loss 1.076
+       tilt_l8: joint-attack 0.527 tpr1 0.009 | best single 0.541 @t=2 num 0.513 cat 0.547 | TSTR 0.752 WD 0.166 TV 0.136
+    tilt_l8 dcr: {'closer_to_member': 0.5575000047683716, 'median_dcr_member': 1.7597471475601196, 'median_dcr_non': 1.8269404172897339, 'attack_auc': 0.506692625}
+  [tilt_l8_same] 15000 steps, 620s, loss 1.072
+  tilt_l8_same: joint-attack 0.531 tpr1 0.015 | best single 0.546 @t=2 num 0.514 cat 0.553 | TSTR 0.746 WD 0.160 TV 0.120
+    tilt_l8_same dcr: {'closer_to_member': 0.5600000023841858, 'median_dcr_member': 1.7935845851898193, 'median_dcr_non': 1.87416672706604, 'attack_auc': 0.510672625}
+saved results5/default_s1.json
+== default seed 2
+  [dev] 15000 steps, 615s, loss 0.953
+  [uniform] 15000 steps, 624s, loss 0.931
+       uniform: joint-attack 0.868 tpr1 0.260 | best single 0.781 @t=60 num 0.743 cat 0.775 | TSTR 0.759 WD 0.066 TV 0.045
+    uniform dcr: {'closer_to_member': 0.6570000052452087, 'median_dcr_member': 1.5957306623458862, 'median_dcr_non': 1.9208048582077026, 'attack_auc': 0.5759436250000001}
+  uniform@3000: joint-attack 0.645 tpr1 0.016 | best single 0.597 @t=125 num 0.570 cat 0.604 | TSTR 0.751 WD 0.075 TV 0.148
+    uniform@3000 dcr: {'closer_to_member': 0.550000011920929, 'median_dcr_member': 2.0495121479034424, 'median_dcr_non': 2.1333703994750977, 'attack_auc': 0.5251827499999999}
+  uniform@9000: joint-attack 0.783 tpr1 0.077 | best single 0.707 @t=125 num 0.661 cat 0.709 | TSTR 0.745 WD 0.066 TV 0.073
+    uniform@9000 dcr: {'closer_to_member': 0.624500036239624, 'median_dcr_member': 1.6980599164962769, 'median_dcr_non': 1.9240412712097168, 'attack_auc': 0.554708}
+  [tilt_l4] 15000 steps, 57936s, loss 1.074
+       tilt_l4: joint-attack 0.609 tpr1 0.010 | best single 0.593 @t=100 num 0.554 cat 0.601 | TSTR 0.736 WD 0.183 TV 0.092
+    tilt_l4 dcr: {'closer_to_member': 0.5885000228881836, 'median_dcr_member': 1.971043348312378, 'median_dcr_non': 2.0472700595855713, 'attack_auc': 0.5261195000000001}
+  [tilt_l8] 15000 steps, 660s, loss 1.073
+       tilt_l8: joint-attack 0.548 tpr1 0.014 | best single 0.563 @t=5 num 0.541 cat 0.557 | TSTR 0.725 WD 0.213 TV 0.098
+    tilt_l8 dcr: {'closer_to_member': 0.5595000386238098, 'median_dcr_member': 1.6663281917572021, 'median_dcr_non': 1.6817903518676758, 'attack_auc': 0.517091}
+  [tilt_l8_same] 15000 steps, 659s, loss 1.074
+  tilt_l8_same: joint-attack 0.552 tpr1 0.014 | best single 0.562 @t=5 num 0.539 cat 0.556 | TSTR 0.741 WD 0.230 TV 0.113
+    tilt_l8_same dcr: {'closer_to_member': 0.5525000095367432, 'median_dcr_member': 1.692409634590149, 'median_dcr_non': 1.7100365161895752, 'attack_auc': 0.51970075}
+saved results5/default_s2.json
+ALL DONE

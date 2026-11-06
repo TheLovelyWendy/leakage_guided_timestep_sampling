@@ -12,7 +12,7 @@ OUT2 = f"results2/{DATASET}_s{SEED}.json"
 base = json.load(open(f"results/{DATASET}_s{SEED}.json"))
 c = base["uniform"]["curve"]
 g_grid = np.clip(np.array(c["joint"]) - 0.5, 0, None)
-g = np.interp(np.arange(1, T + 1), np.array(TS), g_grid); g = g / g.max()  # scale-free in [0,1]
+g = np.interp(np.arange(T), np.array(TS), g_grid); g = g / g.max()  # scale-free in [0,1]
 R2 = {"dataset": DATASET, "seed": SEED, "g": g.tolist(), "runs": {}}
 CK = (6000, 9000, 12000, 15000)
 hi = base["intervals"]["high"]

@@ -2,6 +2,7 @@
 Usage: python experiment.py <dataset: adult|default> <seed> [n_members] [train_steps]
 Writes results/<dataset>_s<seed>.json
 """
+import pandas as pd
 import sys, json, time, os, numpy as np, torch, torch.nn as nn, torch.nn.functional as F
 from sklearn.datasets import fetch_openml
 from sklearn.preprocessing import QuantileTransformer

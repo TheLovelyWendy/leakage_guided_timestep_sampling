@@ -18,7 +18,7 @@ for s, sd in ck.items():
 json.dump(R4, open(OUT4, "w"))
 
 c = R4["runs"]["uniform"]["ckpt"][STEPS]["curve"]
-g = np.clip(np.array(c["joint"]) - 0.5, 0, None); g = np.interp(np.arange(1, T + 1), np.array(TS), g); g = g / (g.max() + 1e-8)
+g = np.clip(np.array(c["joint"]) - 0.5, 0, None); g = np.interp(np.arange(T), np.array(TS), g); g = g / (g.max() + 1e-8)
 pj = TS[int(np.argmax(c["joint"]))]; hi = (max(1, pj // 2), min(T - 1, pj * 2 + 20))
 R4["g"] = g.tolist(); R4["high"] = hi
 def w_hard(): a = np.ones(T); a[hi[0]:hi[1]] = DOWN; return a
