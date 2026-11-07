@@ -1,9 +1,14 @@
 #!/bin/bash
-# Full grid: 2 datasets x 3 seeds. ~45 min per (dataset, seed) on RTX 4070 laptop.
+# Main grid, 2 datasets x 3 seeds.
+set -euo pipefail
 cd "$(dirname "$0")"
+mkdir -p logs
+rm -f logs/run_all.done
+: > logs/results_log.txt
 for ds in adult default; do
   for seed in 0 1 2; do
-    python experiment.py $ds $seed 2000 15000 2>&1 | grep -v Warning | tee -a results/log.txt
+    python experiment.py $ds $seed 2000 15000 2>&1 | grep -v Warning | tee -a logs/results_log.txt
   done
 done
-echo ALL DONE >> results/log.txt
+touch logs/run_all.done
+echo ALL DONE | tee -a logs/results_log.txt

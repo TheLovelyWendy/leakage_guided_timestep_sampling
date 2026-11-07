@@ -14,6 +14,7 @@ from scipy.stats import wasserstein_distance
 DATASET = sys.argv[1]; SEED = int(sys.argv[2])
 N_MEM = int(sys.argv[3]) if len(sys.argv) > 3 else 2000
 STEPS = int(sys.argv[4]) if len(sys.argv) > 4 else 15000
+if DATASET not in ("adult", "default"): sys.exit(f"unknown dataset: {DATASET}")
 T = 1000; dev = "cuda"; DOWN = 0.1
 torch.manual_seed(SEED); np.random.seed(SEED)
 os.makedirs("results", exist_ok=True)
@@ -158,7 +159,14 @@ def evaluate(model, tag, ci=False):
           f"num {max(c['num']):.3f} cat {max(c['cat']):.3f} | TSTR {q['tstr']:.3f} WD {q['wd_num']:.3f} TV {q['tv_cat']:.3f}", flush=True)
     return {"curve": c, "joint_attack": ja, "quality": q}
 
+def check_config(path, n_mem=None, steps=None):
+    """Stop if a stored result at path was made with another training-set size or length."""
+    if os.path.exists(path):
+        r = json.load(open(path)); want = (n_mem or N_MEM, steps or STEPS)
+        if (r.get("n_mem"), r.get("steps")) != want: sys.exit(f"{path} has config {(r.get('n_mem'), r.get('steps'))}, expected {want}")
+
 if __name__ == "__main__":
+    check_config(OUT)
     # ---------- Phase 1: baseline + early-stopping checkpoints ----------
 
     print(f"== {DATASET} seed {SEED}: members={N_MEM}, steps={STEPS}", flush=True)
@@ -176,6 +184,7 @@ if __name__ == "__main__":
     hi = around(pj); width = hi[1] - hi[0]
     lo = (T - 50 - width, T - 50)
     rng = np.random.RandomState(SEED + 100)
+    if not any(r + width <= hi[0] or r >= hi[1] for r in range(1, T - width)): sys.exit(f"no random interval of width {width} avoids {hi}")
     while True:  # random interval of same width, disjoint from the high-leak interval
         r0 = rng.randint(1, T - width); rnd = (r0, r0 + width)
         if rnd[1] <= hi[0] or rnd[0] >= hi[1]: break

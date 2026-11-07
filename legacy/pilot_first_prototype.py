@@ -157,7 +157,7 @@ curve, fm, fn = leakage_curve(base, ts)
 print("\nPhase 1: per-timestep single-step attack AUC (0.5 = random)")
 print(f"{'t':>5} {'logSNR':>7} {'num':>6} {'cat':>6} {'joint':>6}")
 for i, t in enumerate(ts):
-    print(f"{t:>5} {log_snr[t-1]:>7.2f} {curve['auc_num'][i]:>6.3f} {curve['auc_cat'][i]:>6.3f} {curve['auc_joint'][i]:>6.3f}")
+    print(f"{t:>5} {log_snr[t]:>7.2f} {curve['auc_num'][i]:>6.3f} {curve['auc_cat'][i]:>6.3f} {curve['auc_joint'][i]:>6.3f}")
 print(f"multi-timestep joint attack AUC: {joint_attack_auc(fm, fn):.3f}")
 print(f"TSTR (real test AUC, GBDT on synthetic): {tstr(base):.3f}")
 

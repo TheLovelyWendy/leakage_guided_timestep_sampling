@@ -35,6 +35,6 @@ for ds, rs in runs.items():
     # sampling distributions figure
     fig, ax = plt.subplots(figsize=(6, 3.5)); g = np.array(rs[0]["g"]); t = np.arange(1, 1001)
     for l in (1, 2, 4, 8): w = np.exp(-l * g); ax.plot(t, w / w.sum() * 1000, label=f"λ={l}")
-    ax.plot(t, g / g.max() * 1.0, "k:", label="g(t) (scaled)"); ax.set_xscale("log"); ax.set_xlabel("t"); ax.set_ylabel("p(t) × T"); ax.legend(fontsize=8)
+    ax.plot(t, g / max(g.max(), 1e-8), "k:", label="g(t) (scaled)"); ax.set_xscale("log"); ax.set_xlabel("t"); ax.set_ylabel("p(t) × T"); ax.legend(fontsize=8)
     ax.set_title(f"{ds}: tilted timestep distributions (seed {rs[0]['seed']})"); fig.tight_layout(); fig.savefig(f"figures/{ds}_fig6_tilt_dist.png", dpi=150); plt.close(fig)
 open("summary2.md", "w", encoding="utf-8").write("\n".join(md)); print("written summary2.md")

@@ -23,7 +23,7 @@ The full write-up is in `docs/report.pdf`. The earlier proposal is in `docs/prop
 | `experiment4.py` | Robustness to training set size and training length. |
 | `experiment5.py` | Validation with g(t) from a separate model on disjoint rows, plus a distance attack on generated rows. Uses the corrected timestep index. |
 | `analyze.py` to `analyze5.py` | Aggregate the JSON results into figures and markdown tables. |
-| `run_all.sh` to `run_all4.sh` | Run the full grids. `run_all3.sh` and `run_all4.sh` wait for the earlier grid to finish. |
+| `run_all.sh` to `run_all5.sh` | Run the full grids and log to `logs/`. A failed run stops the script. `run_all3.sh` and `run_all4.sh` wait for the earlier grid's `.done` file for up to 24 hours. |
 | `results/` to `results5/` | Raw JSON output of each run, one file per dataset and seed. |
 | `figures/` | All generated figures. |
 | `summaries/` | The markdown tables written by the analysis scripts. |
@@ -52,8 +52,8 @@ python analyze2.py
 python analyze3.py
 python analyze4.py
 
-# validation, one run per dataset and seed
-python experiment5.py adult 0 2000 15000
+# validation
+bash run_all5.sh
 python analyze5.py
 ```
 
@@ -69,4 +69,6 @@ Run every command from the repository root. A single run can be started with `py
 - The code now uses the corrected timestep index. The stored `results2/` to `results4/` were produced before this fix, with g(t) shifted by one step (at most 0.15% of the sampling distribution in total variation), and were not rerun. `analyze2.py` and `analyze3.py` plot them on the old axis.
 - In `results/` to `results4/`, g(t) comes from the rows used for evaluation. `results5/` takes it from separate rows and found no visible selection bias. The quantile transform is still fitted on the evaluation members.
 - The distance attack is weak on every model, so it cannot separate the tilt from early stopping. On this evidence the tilt does not clearly beat early stopping at matched utility.
+- WD and TV use the training members as reference, and test numerical values pass through the quantile transform before TSTR, so out-of-range values are clipped.
+- The online audit members overlap the evaluation members (252 of 500 fall in the joint attack test half).
 - TPR at 1% FPR rests on about 10 test rows and is noisy.

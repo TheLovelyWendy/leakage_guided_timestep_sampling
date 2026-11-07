@@ -10,6 +10,7 @@ sys.argv = sys.argv[:3] + ["2000", "15000"]
 from experiment import *  # noqa
 
 os.makedirs("results3", exist_ok=True); OUT3 = f"results3/{DATASET}_s{SEED}.json"
+check_config(f"results/{DATASET}_s{SEED}.json")
 base = json.load(open(f"results/{DATASET}_s{SEED}.json")); c = base["uniform"]["curve"]
 def interp_g(key):
     g = np.clip(np.array(c[key]) - 0.5, 0, None); g = np.interp(np.arange(T), np.array(TS), g); return g / (g.max() + 1e-8)

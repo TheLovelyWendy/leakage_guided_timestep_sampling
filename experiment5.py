@@ -13,6 +13,7 @@ from sklearn.metrics import roc_auc_score
 
 T, TS, N, STEPS, SEED, dev = E.T, E.TS, E.N_MEM, E.STEPS, E.SEED, E.dev
 os.makedirs("results5", exist_ok=True); OUT = f"results5/{E.DATASET}_s{SEED}.json"
+E.check_config(OUT)
 R = {"dataset": E.DATASET, "seed": SEED, "n_mem": N, "steps": STEPS, "runs": {}}
 
 def curve_to_g(c):

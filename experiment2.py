@@ -9,10 +9,11 @@ from experiment import *  # noqa  (reads DATASET, SEED from argv; defines train/
 
 os.makedirs("results2", exist_ok=True)
 OUT2 = f"results2/{DATASET}_s{SEED}.json"
+check_config(f"results/{DATASET}_s{SEED}.json")
 base = json.load(open(f"results/{DATASET}_s{SEED}.json"))
 c = base["uniform"]["curve"]
 g_grid = np.clip(np.array(c["joint"]) - 0.5, 0, None)
-g = np.interp(np.arange(T), np.array(TS), g_grid); g = g / g.max()  # scale-free in [0,1]
+g = np.interp(np.arange(T), np.array(TS), g_grid); g = g / g.max() if g.max() > 0 else g  # scale-free in [0,1], all zero means uniform
 R2 = {"dataset": DATASET, "seed": SEED, "g": g.tolist(), "runs": {}}
 CK = (6000, 9000, 12000, 15000)
 hi = base["intervals"]["high"]
