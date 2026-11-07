@@ -117,11 +117,14 @@ def leakage_curve(model, reps=8, ci=False):
     model.train()
     return res, np.concatenate(fm, 1), np.concatenate(fn, 1)
 
+ATTACK_EXCLUDE = None  # member indices kept out of the attack test half (rows that steered training)
+
 def joint_attack(fm, fn):
     """Multi-timestep attack (after [39]): logistic regression on log per-t losses; attacker gets half of members/non-members."""
     X = np.log(np.r_[fm, fn] + 1e-8); rng = np.random.RandomState(1)
     im = rng.permutation(N_MEM); h = N_MEM // 2
     tr = np.r_[im[:h], N_MEM + im[:h]]; te = np.r_[im[h:], N_MEM + im[h:]]
+    if ATTACK_EXCLUDE is not None: te = te[~np.isin(te, ATTACK_EXCLUDE)]
     clf = LogisticRegression(max_iter=3000, C=1.0).fit(X[tr], Y[tr]); s = clf.predict_proba(X[te])[:, 1]
     fpr, tpr, _ = roc_curve(Y[te], s)
     return {"auc": float(roc_auc_score(Y[te], s)), "tpr1": float(tpr[fpr <= 0.01].max())}
@@ -146,12 +149,15 @@ def sample(model, n):
 def quality(model):
     sn, sc = sample(model, N_MEM)
     Xs = np.c_[sn, sc[:, :-1]]; ys = sc[:, -1]
-    Xt = np.c_[qt.inverse_transform(Xn_t.cpu().numpy()), Xc_t[:, :-1].cpu().numpy()]; yt = Xc_t[:, -1].cpu().numpy()
+    Xt = np.c_[test[num_cols].values.astype(float), Xc_t[:, :-1].cpu().numpy()]; yt = Xc_t[:, -1].cpu().numpy()
     tstr = roc_auc_score(yt, GradientBoostingClassifier(random_state=0).fit(Xs, ys).predict_proba(Xt)[:, 1]) if len(np.unique(ys)) > 1 else 0.5
     rn = mem[num_cols].values.astype(float); rc = Xc_m.cpu().numpy()
     wd = np.mean([wasserstein_distance(sn[:, i], rn[:, i]) / (rn[:, i].std() + 1e-8) for i in range(NN)])
     tv = np.mean([0.5 * np.abs(np.bincount(sc[:, i], minlength=k) / N_MEM - np.bincount(rc[:, i], minlength=k) / N_MEM).sum() for i, k in enumerate(K)])
-    return {"tstr": float(tstr), "wd_num": float(wd), "tv_cat": float(tv)}
+    rn_t = test[num_cols].values.astype(float); rc_t = Xc_t.cpu().numpy()  # same errors against independent test rows
+    wd_t = np.mean([wasserstein_distance(sn[:, i], rn_t[:, i]) / (rn_t[:, i].std() + 1e-8) for i in range(NN)])
+    tv_t = np.mean([0.5 * np.abs(np.bincount(sc[:, i], minlength=k) / N_MEM - np.bincount(rc_t[:, i], minlength=k) / len(rc_t)).sum() for i, k in enumerate(K)])
+    return {"tstr": float(tstr), "wd_num": float(wd), "tv_cat": float(tv), "wd_test": float(wd_t), "tv_test": float(tv_t)}
 
 def evaluate(model, tag, ci=False):
     c, fm, fn = leakage_curve(model, ci=ci); ja = joint_attack(fm, fn); q = quality(model)

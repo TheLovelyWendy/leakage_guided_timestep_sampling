@@ -8,6 +8,8 @@ Usage: python experiment3.py <dataset> <seed>   -> results3/<dataset>_s<seed>.js
 import sys, json, os, time, numpy as np, torch
 sys.argv = sys.argv[:3] + ["2000", "15000"]
 from experiment import *  # noqa
+import experiment as E
+E.ATTACK_EXCLUDE = np.arange(500)  # audit members steer training, so they stay out of the attack test half
 
 os.makedirs("results3", exist_ok=True); OUT3 = f"results3/{DATASET}_s{SEED}.json"
 check_config(f"results/{DATASET}_s{SEED}.json")

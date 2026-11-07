@@ -69,6 +69,5 @@ Run every command from the repository root. A single run can be started with `py
 - The code now uses the corrected timestep index. The stored `results2/` to `results4/` were produced before this fix, with g(t) shifted by one step (at most 0.15% of the sampling distribution in total variation), and were not rerun. `analyze2.py` and `analyze3.py` plot them on the old axis.
 - In `results/` to `results4/`, g(t) comes from the rows used for evaluation. `results5/` takes it from separate rows and found no visible selection bias. The quantile transform is still fitted on the evaluation members.
 - The distance attack is weak on every model, so it cannot separate the tilt from early stopping. On this evidence the tilt does not clearly beat early stopping at matched utility.
-- WD and TV use the training members as reference, and test numerical values pass through the quantile transform before TSTR, so out-of-range values are clipped.
-- The online audit members overlap the evaluation members (252 of 500 fall in the joint attack test half).
+- The stored results use WD and TV against the training members, TSTR with test values clipped by the quantile transform, and online runs whose audit members overlap the attack test half (252 of 500). The code now also reports `wd_test` and `tv_test`, passes raw test values to TSTR and keeps audit members out of the online attack test half. These changes take effect only on a rerun, so the stored results and the report do not reflect them.
 - TPR at 1% FPR rests on about 10 test rows and is noisy.
