@@ -17,6 +17,10 @@ The full write-up is in `docs/report.pdf`. The earlier proposal is in `docs/prop
 
 | Path | Content |
 |---|---|
+| `experiment6.py` | **Final pipeline used in the report.** One run per dataset, seed, member count and training length. g(t) and the intervals come from a separate dev model on disjoint rows, audit members are kept out of every attack test half, and every model also faces a distance attack. Mode `full` runs all methods, mode `robust` runs the robustness subset. Resumes from stored runs. |
+| `analyze6.py` | Aggregates `results6/` into `summaries/summary6.md` and the figures in `figures/`. |
+| `nrp/` | Kubernetes job files and generator for running the `experiment6.py` grid on the NRP Nautilus cluster. |
+| `results6/` | Raw JSON of the final grid (18 runs). |
 | `experiment.py` | Model, losses, attacks, metrics. Running it does the main experiment (uniform baseline, early-stopping checkpoints, fixed interval rule and controls, U-shaped sampler). |
 | `experiment2.py` | Exponential tilt sweep (lambda = 1, 2, 4, 8) with checkpoints. Needs `results/` first. |
 | `experiment3.py` | Online adaptive tilt and per-component weighting. Needs `results/` first. |
@@ -24,7 +28,7 @@ The full write-up is in `docs/report.pdf`. The earlier proposal is in `docs/prop
 | `experiment5.py` | Validation with g(t) from a separate model on disjoint rows, plus a distance attack on generated rows. Uses the corrected timestep index. |
 | `analyze.py` to `analyze5.py` | Aggregate the JSON results into figures and markdown tables. |
 | `run_all.sh` to `run_all5.sh` | Run the full grids and log to `logs/`. A failed run stops the script. `run_all3.sh` and `run_all4.sh` wait for the earlier grid's `.done` file for up to 24 hours. |
-| `results/` to `results5/` | Raw JSON output of each run, one file per dataset and seed. |
+| `results/` to `results5/` | Raw JSON of the earlier runs, before the fixes listed below. Kept for reference. |
 | `figures/` | All generated figures. |
 | `summaries/` | The markdown tables written by the analysis scripts. |
 | `logs/` | Console logs of the full runs. |
@@ -38,6 +42,14 @@ Requirements are a CUDA GPU (the code uses `cuda`), Python 3.12 and the packages
 ```bash
 pip install -r requirements.txt
 
+# final grid used in the report: main runs (3 seeds, mode full) and robustness (2 seeds, mode robust)
+python experiment6.py adult 0 2000 15000 full      # repeat for seeds 0-2 and for default
+python experiment6.py adult 0 1000 15000 robust    # also 4000 15000 and 2000 30000, seeds 0-1
+python analyze6.py
+
+# on NRP: python nrp/gen_jobs.py, then kubectl apply -f nrp/jobs/ (needs the ConfigMap ece285-code and the PVC ece285-tab)
+
+# earlier pipeline, kept for reference
 # main grid, 2 datasets x 3 seeds (about 1 hour per run on an RTX 4070 laptop GPU)
 bash run_all.sh
 
@@ -61,13 +73,12 @@ Run every command from the repository root. A single run can be started with `py
 
 ## Notes and limitations
 
+- The report uses `results6/` only. Those runs use the exact multinomial posterior in the categorical sampler, g(t) and intervals from a separate dev model on disjoint rows, WD and TV against the real test rows, TSTR on raw test values, and audit members kept out of the attack test half. The earlier `results/` to `results5/` lack some of these fixes, and running the older analysis scripts overwrites the figures in `figures/`.
 - The main grids use 3 seeds. The robustness grid uses 2 seeds.
 - The model is a small MLP and the datasets are small, so the results describe a heavily overfitted regime.
-- TSTR alone hides some damage to the marginal distributions. Please look at the WD and TV columns as well.
+- TSTR changes little for any method, so comparisons at matched TSTR are a weak test. Please look at the WD and TV columns as well. The tilt roughly doubles the numerical WD at lambda = 8.
 - The online variant measures g(t) as the relative gap in mean joint loss on an audit split. The offline version uses the AUC of the single-step attack. The two are different quantities.
-- The categorical loss is a cross entropy on the clean category. This is a simplification of the TabDDPM multinomial loss. The categorical sampler is also simplified, since it ignores the current noisy category.
-- The code now uses the corrected timestep index. The stored `results2/` to `results4/` were produced before this fix, with g(t) shifted by one step (at most 0.15% of the sampling distribution in total variation), and were not rerun. `analyze2.py` and `analyze3.py` plot them on the old axis.
-- In `results/` to `results4/`, g(t) comes from the rows used for evaluation. `results5/` takes it from separate rows and found no visible selection bias. The quantile transform is still fitted on the evaluation members.
-- The distance attack is weak on every model, so it cannot separate the tilt from early stopping. On this evidence the tilt does not clearly beat early stopping at matched utility.
-- The stored results use WD and TV against the training members, TSTR with test values clipped by the quantile transform, and online runs whose audit members overlap the attack test half (252 of 500). The code now also reports `wd_test` and `tv_test`, passes raw test values to TSTR and keeps audit members out of the online attack test half. These changes take effect only on a rerun, so the stored results and the report do not reflect them.
+- The categorical loss is a cross entropy on the clean category, a simplification of the TabDDPM multinomial loss.
+- The dev model shares the quantile transform fitted on the evaluation members.
+- The distance attack is weak on every model, so it cannot separate the tilt from early stopping.
 - TPR at 1% FPR rests on about 10 test rows and is noisy.

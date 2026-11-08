@@ -27,7 +27,10 @@ if DATASET == "adult":
     num_cols = ["age", "fnlwgt", "education-num", "capital-gain", "capital-loss", "hours-per-week"]
     cat_cols = ["workclass", "education", "marital-status", "occupation", "relationship", "race", "sex", "native-country", "class"]
 else:
-    df = fetch_openml(data_id=42477, as_frame=True).frame.dropna()
+    try: df = fetch_openml(data_id=42477, as_frame=True).frame.dropna()
+    except TypeError:  # some pandas/sklearn versions fail in the pandas ARFF parser on this file
+        df = fetch_openml(data_id=42477, as_frame=True, parser="liac-arff").frame.dropna()
+        for c in df.columns[:-1]: df[c] = df[c].astype("int64")  # match the pandas-parser dtypes
     cat_cols = ["x2", "x3", "x4"] + [f"x{i}" for i in range(6, 12)] + ["y"]
     num_cols = [c for c in df.columns if c not in cat_cols]
     for c in cat_cols: df[c] = df[c].astype(str)
@@ -140,7 +143,11 @@ def sample(model, n):
         o, new = 0, []
         for k in K:
             p0 = F.softmax(out[:, NN + o:NN + o + k], 1)
-            new.append(F.one_hot(torch.multinomial(abar[t - 1] * p0 + (1 - abar[t - 1]) / k, 1).squeeze(1), k).float() if t > 0 else F.one_hot(p0.argmax(1), k).float()); o += k
+            if t > 0:  # exact multinomial posterior q(x_{t-1} | x_t, x0 = p0), as in TabDDPM
+                post = (a * xc[:, o:o + k] + (1 - a) / k) * (abar[t - 1] * p0 + (1 - abar[t - 1]) / k)
+                new.append(F.one_hot(torch.multinomial(post / post.sum(1, keepdim=True), 1).squeeze(1), k).float())
+            else: new.append(F.one_hot(p0.argmax(1), k).float())
+            o += k
         xc = torch.cat(new, 1)
     model.train(); idx, o = [], 0
     for k in K: idx.append(xc[:, o:o + k].argmax(1)); o += k
