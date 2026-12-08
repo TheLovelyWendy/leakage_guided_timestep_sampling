@@ -18,6 +18,9 @@ The full write-up is in `docs/report.pdf`. The earlier proposal is in `docs/prop
 | Path | Content |
 |---|---|
 | `experiment6.py` | **Final pipeline used in the report.** One run per dataset, seed, member count and training length. g(t) and the intervals come from a separate dev model on disjoint rows, audit members are kept out of every attack test half, and every model also faces a distance attack. Mode `full` runs all methods, mode `robust` runs the robustness subset. Resumes from stored runs. |
+| `experiment7.py` | Supplementary checks on top of `experiment6.py`, reusing its g(t) and intervals from `nrp/data/g6.json`. Equal-width narrow intervals at the categorical peak, the joint peak and a random place, a dev model with its own quantile transform, pairwise dependence errors and TSTR with logistic regression, loss scale of the per-component weights, and wall-clock cost. |
+| `analyze7.py` | Aggregates `results7/` into `summaries/summary7.md`. |
+| `results7/` | Raw JSON of the supplementary runs (6 runs). |
 | `analyze6.py` | Aggregates `results6/` into `summaries/summary6.md` and the figures in `figures/`. |
 | `nrp/` | Kubernetes job files and generator for running the `experiment6.py` grid on the NRP Nautilus cluster. |
 | `results6/` | Raw JSON of the final grid (18 runs). |
@@ -47,7 +50,11 @@ python experiment6.py adult 0 2000 15000 full      # repeat for seeds 0-2 and fo
 python experiment6.py adult 0 1000 15000 robust    # also 4000 15000 and 2000 30000, seeds 0-1
 python analyze6.py
 
-# on NRP: python nrp/gen_jobs.py, then kubectl apply -f nrp/jobs/ (needs the ConfigMap ece285-code and the PVC ece285-tab)
+# supplementary checks (needs results6 for g; seeds 0-2, both datasets)
+python experiment7.py adult 0
+python analyze7.py
+
+# on NRP: python nrp/gen_jobs.py (or python nrp/gen_jobs.py exp7), then kubectl apply -f nrp/jobs/ (needs the ConfigMap ece285-code and the PVC ece285-tab)
 
 # earlier pipeline, kept for reference
 # main grid, 2 datasets x 3 seeds (about 1 hour per run on an RTX 4070 laptop GPU)
@@ -79,6 +86,7 @@ Run every command from the repository root. A single run can be started with `py
 - TSTR changes little for any method, so comparisons at matched TSTR are a weak test. Please look at the WD and TV columns as well. The tilt roughly doubles the numerical WD at lambda = 8.
 - The online variant measures g(t) as the relative gap in mean joint loss on an audit split. The offline version uses the AUC of the single-step attack. The two are different quantities.
 - The categorical loss is a cross entropy on the clean category, a simplification of the TabDDPM multinomial loss.
-- The dev model shares the quantile transform fitted on the evaluation members.
+- The dev model of `results6` shares the quantile transform fitted on the evaluation members. `results7` repeats it with its own transform and gets the same curve and attack AUC.
+- `results7` shows that the tilt at lambda = 8 distorts pairwise dependence more than early stopping, most on Default.
 - The distance attack is weak on every model, so it cannot separate the tilt from early stopping.
 - TPR at 1% FPR rests on about 10 test rows and is noisy.
